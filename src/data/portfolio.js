@@ -18,16 +18,18 @@ export const personalInfo = {
   shortName: 'Samim Hamza',
   title: 'Software Engineer | Applied AI',
   supportingDescriptor: 'Full-Stack Development & Applied AI',
-  heroHeadline: 'Software Engineer | Applied AI',
+  heroHeadline: 'Ahmad Samim Hamza',
   heroSupportingLine:
-    'Building RAG & multi-agent systems, backend services, and full-stack web applications.',
+    'Applied AI / Software Engineer based in Jyväskylä, Finland — building RAG & multi-agent systems, backend services, and full-stack web applications.',
+  availabilityLine:
+    'Open to full-time, trainee, and part-time roles. Based in Jyväskylä and able to relocate within Finland; no employer sponsorship needed.',
   heroIntro:
-    "I'm a software engineer based in Finland with 5 years of experience building web applications and backend systems. Recently, my work has focused on applied AI, including enterprise RAG systems, multi-agent workflows, and hybrid search pipelines on AWS. My core tools are Python, TypeScript, React, Next.js, PostgreSQL, and FastAPI.",
+    "I'm a software engineer based in Jyväskylä, Finland, with 5 years of experience building web applications and backend systems. Recently, my work has focused on applied AI, including enterprise RAG systems, multi-agent workflows, and hybrid search pipelines on AWS. My core tools are Python, TypeScript, React, Next.js, PostgreSQL, and FastAPI.",
   aboutHeading:
     'Hi, I’m Samim. I’m a software engineer building RAG & multi-agent systems, backend APIs, and full-stack web applications.',
   aboutIntroParagraphs: [
     "I'm a software engineer with 5 years of practical experience, currently studying for my Master's in Artificial Intelligence at the University of Jyväskylä in Finland. My background is rooted in building web applications, backend APIs, and internal business tools.",
-    "During my summer contract at Konecranes, I built an internal assistant to help engineers search through technical manuals and documentation. I tested different RAG setups using AWS Bedrock and LangGraph, hooked the retrieval backend up to a Next.js and FastAPI app, and gathered feedback from real users to tune search relevance and speed.",
+    "During my summer contract at Konecranes, I built and evaluated a proof-of-concept knowledge assistant for searching technical manuals and documentation. I compared three RAG approaches using AWS Bedrock, LangChain, and LangGraph behind a Next.js and FastAPI app, then documented the findings and handed the work over. The POC was not taken into production use.",
     "Before that, I led an 8-person engineering team on Dara.af (an e-commerce platform) and spent several years building ERP systems for logistics companies. I primarily write Python, TypeScript, PHP, and SQL, and I focus on clean architecture, practical tests, and building tools that make daily work easier.",
   ],
   aiAssistedStatement:
@@ -49,7 +51,7 @@ export const capabilities = [
     title: 'Applied AI',
     description: 'RAG pipelines, multi-agent workflows, and retrieval evaluation.',
     projectLink: '/projects#enterprise-rag',
-    projectLabel: 'Enterprise RAG Assistant',
+    projectLabel: 'Konecranes RAG POC',
   },
   {
     title: 'Backend Engineering',
@@ -81,11 +83,11 @@ export const experience = [
     location: 'Hyvinkää, Finland',
     logo: logoKonecranes,
     bullets: [
-      'Built and deployed an internal knowledge assistant to help engineers search across 100+ technical documents (PDF, XML, and XLSX).',
-      'Tested and compared three RAG approaches using AWS Bedrock, LangChain, and LangGraph, connecting them to a shared Next.js and FastAPI web app.',
-      'Set up a multi-agent workflow for handling multi-step queries, with PostgreSQL storing user accounts and feedback.',
-      'Deployed the application to AWS (ECS, RDS, Amplify) and monitored query latency and retrieval quality using CloudWatch.',
-      'Worked directly with internal users, documented how the system works, and handed it over to the engineering team.',
+      'Built a proof-of-concept knowledge assistant for searching technical documents in PDF, XML, and XLSX formats.',
+      'Compared three RAG approaches using AWS Bedrock, LangChain, and LangGraph behind a shared Next.js and FastAPI web app, evaluating retrieval quality and query latency.',
+      'Set up a multi-agent workflow for handling multi-step queries, with PostgreSQL storing accounts and feedback for evaluation.',
+      'Ran the POC in an AWS evaluation environment (ECS, RDS, Amplify) and monitored query latency and retrieval quality using CloudWatch.',
+      'Documented the architecture, evaluation findings, limitations, and what production use would require, and handed everything over at the end of the contract. The POC was not taken into production.',
     ],
   },
   {
@@ -206,7 +208,7 @@ export const skillCategories = [
       'REST APIs',
     ],
     relatedProjects: [
-      { name: 'Enterprise RAG Assistant', href: '/projects#enterprise-rag' },
+      { name: 'Konecranes RAG POC', href: '/projects#enterprise-rag' },
       {
         name: 'Freight & Logistics ERP',
         href: '/projects#freight-logistics-erp',
@@ -228,7 +230,7 @@ export const skillCategories = [
     relatedProjects: [
       { name: 'Dara.af E-Commerce', href: '/projects#dara-af' },
       { name: 'PGL ERP System', href: '/projects#pgl-erp' },
-      { name: 'Enterprise RAG UI', href: '/projects#enterprise-rag' },
+      { name: 'Konecranes RAG POC UI', href: '/projects#enterprise-rag' },
     ],
   },
   {
@@ -242,7 +244,7 @@ export const skillCategories = [
       'Redis',
     ],
     relatedProjects: [
-      { name: 'Enterprise RAG Assistant', href: '/projects#enterprise-rag' },
+      { name: 'Konecranes RAG POC', href: '/projects#enterprise-rag' },
       { name: 'Dara.af E-Commerce', href: '/projects#dara-af' },
       { name: 'PGL ERP System', href: '/projects#pgl-erp' },
     ],
@@ -264,7 +266,7 @@ export const skillCategories = [
       'LLM Evaluation',
     ],
     relatedProjects: [
-      { name: 'Enterprise RAG Assistant', href: '/projects#enterprise-rag' },
+      { name: 'Konecranes RAG POC', href: '/projects#enterprise-rag' },
       {
         name: 'CRAG Hybrid Retriever',
         href: '/projects#crag-hybrid-retriever',
@@ -281,7 +283,7 @@ export const skillCategories = [
       'Logging & Monitoring',
     ],
     relatedProjects: [
-      { name: 'Enterprise RAG Assistant', href: '/projects#enterprise-rag' },
+      { name: 'Konecranes RAG POC', href: '/projects#enterprise-rag' },
       {
         name: 'CRAG Hybrid Retriever CI',
         href: '/projects#crag-hybrid-retriever',
@@ -293,7 +295,7 @@ export const skillCategories = [
     skills: ['Claude Code', 'Cursor', 'Antigravity'],
     note: 'Used to speed up boilerplate and routine coding, while I handle system design, reviews, and tests myself.',
     relatedProjects: [
-      { name: 'Enterprise RAG Assistant', href: '/projects#enterprise-rag' },
+      { name: 'Konecranes RAG POC', href: '/projects#enterprise-rag' },
       {
         name: 'Freight & Logistics ERP',
         href: '/projects#freight-logistics-erp',
@@ -316,11 +318,11 @@ export const skillCategories = [
 export const projects = [
   {
     id: 'enterprise-rag',
-    name: 'Enterprise RAG & Multi-Agent Assistant',
+    name: 'Konecranes RAG Knowledge Assistant (Proof of Concept)',
     date: '05/2026 – 08/2026',
-    context: 'Konecranes, professional project',
+    context: 'Konecranes, fixed-term contract — proof of concept',
     description:
-      'An internal knowledge assistant built for Konecranes to help staff search through 100+ technical documents (PDFs, spreadsheets, and XML files). I compared three different RAG architectures behind a Next.js and FastAPI interface, added a user feedback loop in PostgreSQL, and deployed the stack on AWS.',
+      'A proof-of-concept knowledge assistant built at Konecranes for searching technical documents (PDFs, spreadsheets, and XML files). I compared three RAG architectures behind a Next.js and FastAPI interface, evaluated retrieval quality and latency, and documented the findings and handover. It was not taken into production use.',
     logo: logoKonecranes,
     tags: [
       'Python',
@@ -337,16 +339,16 @@ export const projects = [
     featured: true,
     caseStudy: {
       problem:
-        'Engineers and operational staff spent too much time manually digging through over 100 internal manuals, spreadsheets, and XML specs to find technical details.',
-      role: 'Software Development Specialist (AI/ML). I handled the research, backend implementation, UI integration, deployment, and documentation.',
+        'Engineers and operational staff spent too much time manually digging through internal manuals, spreadsheets, and XML specs to find technical details.',
+      role: 'Software Development Specialist (AI/ML) – Fixed-Term Summer Contract. I handled the research, backend implementation, UI integration, evaluation, and documentation.',
       architecture:
-        'A Next.js chat frontend connected to a FastAPI backend. The retrieval system tested AWS Bedrock, LangChain, and LangGraph pipelines reading from an S3 document store. PostgreSQL handled authentication, chat history, and thumbs up/down user feedback.',
+        'A Next.js chat frontend connected to a FastAPI backend. The retrieval system tested AWS Bedrock, LangChain, and LangGraph pipelines reading from an S3 document store. PostgreSQL handled authentication, chat history, and thumbs up/down feedback used for evaluation.',
       decisions:
-        'Rather than picking one RAG framework blindly, I built a switchable backend to test AWS Bedrock against LangChain and LangGraph directly with users. I also added a supervisor agent to split complex, multi-part questions into simpler search steps.',
+        'Rather than picking one RAG framework blindly, I built a switchable backend so the three approaches could be compared on the same documents and questions. I also added a supervisor agent to split complex, multi-part questions into simpler search steps.',
       evaluation:
-        'Deployed the app to AWS (ECS and RDS) and tracked query times in CloudWatch. Collected user feedback on answer accuracy to tune chunk sizes and retrieval prompts.',
+        'Ran the POC in an AWS evaluation environment (ECS and RDS), tracked query latency in CloudWatch, and assessed retrieval quality and answer relevance to compare the three approaches and identify failure modes such as chunking and exact part-code matching.',
       outcome:
-        'Delivered a working internal tool with complete setup documentation, and handed it off to the internal development team at the end of the contract.',
+        'Delivered an evaluated proof of concept with full documentation — architecture, comparison findings, limitations, and what production use would require next — and handed it over at the end of the contract. It was not taken into production and has no current users.',
     },
   },
   {
@@ -558,7 +560,7 @@ export const projects = [
       'An open-source administration tool built for a local non-profit organization to track donations and relief distribution. Built with React and Mantine UI.',
     link: {
       href: 'https://github.com/samimhamza/gpf_frontend_mantine',
-      label: 'github.com',
+      label: 'github.com/samimhamza/gpf_frontend_mantine',
     },
     logo: logoGPF,
     tags: ['React', 'Mantine', 'REST API'],
@@ -574,7 +576,7 @@ export const projects = [
       'An inventory and sales management tool built for a regional trading company using Laravel, Nuxt.js, and PostgreSQL.',
     link: {
       href: 'https://github.com/samimhamza/teebalhoorfrontend',
-      label: 'github.com',
+      label: 'github.com/samimhamza/teebalhoorfrontend',
     },
     logo: logoTeebAlhoor,
     tags: ['Laravel', 'Nuxt.js', 'Vue.js', 'PostgreSQL'],

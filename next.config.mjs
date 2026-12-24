@@ -5,16 +5,31 @@ import remarkGfm from 'remark-gfm'
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   pageExtensions: ['js', 'jsx', 'ts', 'tsx', 'mdx'],
-  experimental: {
-    outputFileTracingIncludes: {
-      '/articles/*': ['./src/app/articles/**/*.mdx'],
-    },
-  },
   async redirects() {
     return [
       {
         source: '/cv',
         destination: '/cv.pdf',
+        permanent: false,
+      },
+      {
+        source: '/skill',
+        destination: '/skills',
+        permanent: true,
+      },
+      {
+        source: '/articles',
+        destination: '/projects',
+        permanent: false,
+      },
+      {
+        source: '/articles/:path*',
+        destination: '/projects',
+        permanent: false,
+      },
+      {
+        source: '/blog',
+        destination: '/',
         permanent: false,
       },
     ]

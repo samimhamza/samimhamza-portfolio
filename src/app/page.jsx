@@ -242,6 +242,9 @@ export default async function Home() {
           <p className="mt-6 text-base leading-relaxed text-zinc-600 dark:text-zinc-400">
             {personalInfo.heroIntro}
           </p>
+          <p className="mt-4 text-sm font-medium text-zinc-700 dark:text-zinc-300">
+            {personalInfo.availabilityLine}
+          </p>
           <p className="mt-5 text-sm text-zinc-600 dark:text-zinc-400">
             <strong className="font-semibold text-zinc-800 dark:text-zinc-200">
               Top Skills:{' '}
@@ -261,7 +264,7 @@ export default async function Home() {
               <ArrowDownIcon className="ml-2 h-4 w-4 stroke-zinc-400 transition group-active:stroke-zinc-600 dark:group-hover:stroke-zinc-50 dark:group-active:stroke-zinc-50" />
             </Button>
             <Button
-              href={personalInfo.links.email}
+              href="/contact"
               variant="secondary"
               className="group"
             >

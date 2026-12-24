@@ -4,13 +4,7 @@ import clsx from 'clsx'
 
 import { Button } from '@/components/Button'
 import { Container } from '@/components/Container'
-import {
-  FacebookIcon,
-  GitHubIcon,
-  InstagramIcon,
-  LinkedInIcon,
-  XIcon,
-} from '@/components/SocialIcons'
+import { GitHubIcon, LinkedInIcon, XIcon } from '@/components/SocialIcons'
 import { ArrowDownIcon } from '@/app/page'
 import {
   education,
@@ -266,20 +260,6 @@ export default function About() {
               target="_blank"
             >
               X (@SamimHamza1)
-            </SocialLink>
-            <SocialLink
-              href={personalInfo.links.facebook}
-              icon={FacebookIcon}
-              target="_blank"
-            >
-              Facebook
-            </SocialLink>
-            <SocialLink
-              href={personalInfo.links.instagram}
-              icon={InstagramIcon}
-              target="_blank"
-            >
-              Instagram
             </SocialLink>
           </ul>
         </div>
