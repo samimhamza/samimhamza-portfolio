@@ -4,7 +4,7 @@ import clsx from 'clsx'
 
 import { Button } from '@/components/Button'
 import { Container } from '@/components/Container'
-import { GitHubIcon, LinkedInIcon, XIcon } from '@/components/SocialIcons'
+import { GitHubIcon, LinkedInIcon } from '@/components/SocialIcons'
 import { ArrowDownIcon } from '@/app/page'
 import {
   education,
@@ -249,18 +249,6 @@ export default function About() {
                 <ArrowDownIcon className="ml-2 h-4 w-4 stroke-zinc-400 transition group-active:stroke-zinc-600 dark:group-hover:stroke-zinc-50 dark:group-active:stroke-zinc-50" />
               </Button>
             </li>
-            <li className="border-t border-zinc-100 pt-6 dark:border-zinc-700/40">
-              <p className="text-xs font-semibold uppercase tracking-wider text-zinc-400 dark:text-zinc-500">
-                Other Profiles
-              </p>
-            </li>
-            <SocialLink
-              href={personalInfo.links.x}
-              icon={XIcon}
-              target="_blank"
-            >
-              X (@SamimHamza1)
-            </SocialLink>
           </ul>
         </div>
       </div>

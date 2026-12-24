@@ -9,7 +9,6 @@ import {
   GitHubIcon,
   InstagramIcon,
   LinkedInIcon,
-  XIcon,
 } from '@/components/SocialIcons'
 import {
   capabilities,
@@ -285,12 +284,6 @@ export default async function Home() {
               aria-label="Follow on GitHub"
               icon={GitHubIcon}
               target="_blank"
-            />
-            <SocialLink
-              href={personalInfo.links.x}
-              aria-label="Follow on X"
-              target="_blank"
-              icon={XIcon}
             />
             <SocialLink
               href={personalInfo.links.facebook}
