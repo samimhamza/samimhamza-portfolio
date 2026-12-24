@@ -1,7 +1,11 @@
 import Link from 'next/link'
 
 import { SimpleLayout } from '@/components/SimpleLayout'
-import { skillCategories } from '@/data/portfolio'
+import {
+  alsoWorkedWith,
+  courseworkSkills,
+  skillCategories,
+} from '@/data/portfolio'
 
 export const metadata = {
   title: 'Skills',
@@ -78,6 +82,27 @@ export default function Skills() {
             )}
           </div>
         ))}
+      </div>
+
+      <div className="mt-10 space-y-3 text-sm">
+        <p>
+          <span className="font-semibold text-zinc-800 dark:text-zinc-200">
+            Also worked with:{' '}
+          </span>
+          <span className="text-zinc-600 dark:text-zinc-400">
+            {alsoWorkedWith.join(', ')}
+          </span>
+        </p>
+        <p>
+          <span className="font-semibold text-zinc-800 dark:text-zinc-200">
+            Coursework &amp; research:{' '}
+          </span>
+          <span className="text-zinc-600 dark:text-zinc-400">
+            {courseworkSkills.join(', ')} — studied through university
+            coursework and thesis research, distinct from commercial
+            experience.
+          </span>
+        </p>
       </div>
     </SimpleLayout>
   )
