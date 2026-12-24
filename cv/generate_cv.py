@@ -66,7 +66,7 @@ story.append(Paragraph(
     '<a href="https://www.linkedin.com/in/ahmadsamimhamza/">linkedin.com/in/ahmadsamimhamza</a> | '
     '<a href="https://github.com/samimhamza">github.com/samimhamza</a>', sContact))
 story.append(Paragraph(
-    "Open to full-time, trainee, and part-time roles | Able to relocate within Finland | "
+    "Open to full-time roles | Able to relocate within Finland | "
     "No employer sponsorship needed", sAvail))
 
 heading("ABOUT ME")
