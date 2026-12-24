@@ -29,6 +29,7 @@ export function Footer() {
                   <NavLink href="/projects">Projects</NavLink>
                   <NavLink href="/skills">Skills</NavLink>
                   <NavLink href="/cv" target="_blank">CV</NavLink>
+                  <NavLink href="/contact">Contact</NavLink>
                   <NavLink
                     href="https://www.linkedin.com/in/ahmadsamimhamza/"
                     target="_blank"
