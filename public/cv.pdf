@@ -2,7 +2,7 @@
 %     ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 8 0 R
+/F1 2 0 R /F2 3 0 R
 >>
 endobj
 2 0 obj
@@ -19,38 +19,33 @@ endobj
 <<
 /A <<
 /S /URI /Type /Action /URI (mailto:samim.hamza7@gmail.com)
->> /Border [ 0 0 0 ] /Rect [ 127.7406 757.1487 236.4206 767.7087 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 123.8793 767.078 235.0293 777.878 ] /Subtype /Link /Type /Annot
 >>
 endobj
 5 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://samimhamza.com)
->> /Border [ 0 0 0 ] /Rect [ 396.1494 757.1487 467.535 767.7087 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 398.3883 767.078 471.3963 777.878 ] /Subtype /Link /Type /Annot
 >>
 endobj
 6 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://www.linkedin.com/in/ahmadsamimhamza/)
->> /Border [ 0 0 0 ] /Rect [ 175.2166 745.1487 315.075 755.7087 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 172.4343 755.078 315.4713 765.878 ] /Subtype /Link /Type /Annot
 >>
 endobj
 7 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://github.com/samimhamza)
->> /Border [ 0 0 0 ] /Rect [ 322.2558 745.1487 420.059 755.7087 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 322.8153 755.078 422.8413 765.878 ] /Subtype /Link /Type /Annot
 >>
 endobj
 8 0 obj
 <<
-/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
->>
-endobj
-9 0 obj
-<<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R ] /Contents 14 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 13 0 R /Resources <<
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R ] /Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 11 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -58,806 +53,346 @@ endobj
 >> /Type /Page
 >>
 endobj
+9 0 obj
+<<
+/PageMode /UseNone /Pages 11 0 R /Type /Catalog
+>>
+endobj
 10 0 obj
 <<
-/Contents 15 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 13 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/Author (Ahmad Samim Hamza) /CreationDate (D:20261224174618+02'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261224174618+02'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Ahmad Samim Hamza Resume) /Trapped /False
 >>
 endobj
 11 0 obj
 <<
-/PageMode /UseNone /Pages 13 0 R /Type /Catalog
+/Count 1 /Kids [ 8 0 R ] /Type /Pages
 >>
 endobj
 12 0 obj
 <<
-/Author (Ahmad Samim Hamza) /CreationDate (D:20261224152513+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261224152513+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Ahmad Samim Hamza Resume) /Trapped /False
->>
-endobj
-13 0 obj
-<<
-/Count 2 /Kids [ 9 0 R 10 0 R ] /Type /Pages
->>
-endobj
-14 0 obj
-<<
-/Length 10512
+/Length 10668
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 42.85039 783.7087 cm
+1 0 0 1 40.01575 791.378 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 18 Tf 21 TL 160.7644 0 Td (Ahmad Samim Hamza) Tj T* -160.7644 0 Td ET
+BT 1 0 0 1 0 2 Tm /F2 17 Tf 19 TL 168.8225 0 Td (Ahmad Samim Hamza) Tj T* -168.8225 0 Td ET
 Q
 Q
 q
-1 0 0 1 42.85039 770.7087 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.5 Tm /F1 10.5 Tf 13 TL 183.3874 0 Td (Software Engineer | Applied AI) Tj T* -183.3874 0 Td ET
-Q
-Q
-q
-1 0 0 1 42.85039 767.7087 cm
-Q
-q
-1 0 0 1 42.85039 755.7087 cm
-q
-BT 1 0 0 1 0 3.2 Tm 84.8902 0 Td 12 TL /F1 8.8 Tf 0 0 0 rg (samim.hamza7@gmail.com) Tj ( | +358 449543211 | Jyvaskyla, Finland | ) Tj (samimhamza.com) Tj T* -84.8902 0 Td ET
-Q
-Q
-q
-1 0 0 1 42.85039 743.7087 cm
-q
-BT 1 0 0 1 0 3.2 Tm 132.3662 0 Td 12 TL /F1 8.8 Tf 0 0 0 rg (linkedin.com/in/ahmadsamimhamza) Tj ( | ) Tj (github.com/samimhamza) Tj T* -132.3662 0 Td ET
-Q
-Q
-q
-1 0 0 1 42.85039 739.7087 cm
-Q
-q
-1 0 0 1 42.85039 715.7087 cm
+1 0 0 1 40.01575 777.878 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 15.2 Tm /F2 8.8 Tf 12 TL 15.8938 0 Td (Open to full-time, trainee, and part-time roles. Based in Jyvaskyla and able to relocate within Finland; no employer) Tj T* 194.6384 0 Td (sponsorship needed.) Tj T* -210.5322 0 Td ET
+BT 1 0 0 1 0 2.5 Tm /F1 11 Tf 13.5 TL 182.822 0 Td (Software Engineer | Applied AI) Tj T* -182.822 0 Td ET
 Q
 Q
 q
-1 0 0 1 42.85039 696.7087 cm
+1 0 0 1 40.01575 765.878 cm
+q
+BT 1 0 0 1 0 3 Tm 83.86355 0 Td 12 TL /F1 9 Tf 0 0 0 rg (samim.hamza7@gmail.com) Tj ( | +358 449543211 | Jyvaskyla, Finland | ) Tj (samimhamza.com) Tj T* -83.86355 0 Td ET
+Q
+Q
+q
+1 0 0 1 40.01575 753.878 cm
+q
+BT 1 0 0 1 0 3 Tm 132.4185 0 Td 12 TL /F1 9 Tf 0 0 0 rg (linkedin.com/in/ahmadsamimhamza) Tj ( | ) Tj (github.com/samimhamza) Tj T* -132.4185 0 Td ET
+Q
+Q
+q
+1 0 0 1 40.01575 741.878 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (ABOUT ME) Tj T* ET
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL 64.55855 0 Td (Open to full-time roles | Able to relocate within Finland | No employer sponsorship needed) Tj T* -64.55855 0 Td ET
 Q
 Q
 q
-1 0 0 1 42.85039 693.1087 cm
+1 0 0 1 40.01575 724.378 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 10.5 Tf 12.5 TL (ABOUT ME) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40.01575 722.778 cm
 q
 .6 w
 1 J
 .827451 .827451 .827451 RG
-n 0 0 m 509.5748 0 l S
+n 0 0 m 515.2441 0 l S
 Q
 Q
 q
-1 0 0 1 42.85039 608.6087 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 71.7 Tm /F1 8.8 Tf 11.5 TL (Software Engineer specializing in Applied AI and Master's student in Artificial Intelligence at the University of Jyvaskyla \(expected) Tj T* (May 2027\), with 5 years of experience building web applications, backend APIs, and internal business systems. At Konecranes, I) Tj T* (built and evaluated a proof-of-concept RAG and multi-agent knowledge assistant on AWS \(Bedrock, LangGraph, LangChain\)) Tj T* (behind a Next.js and FastAPI application with PostgreSQL feedback storage and CloudWatch monitoring; the POC was) Tj T* (documented and handed over, and was not taken into production use. Earlier in my career, I led an 8-person engineering team) Tj T* (building Dara.af and developed production ERP and logistics systems. My core stack includes Python, TypeScript, React, Next.js,) Tj T* (FastAPI, NestJS, Laravel, PostgreSQL, and AWS.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 589.6087 cm
+1 0 0 1 40.01575 673.378 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (SKILLS) Tj T* ET
+BT 1 0 0 1 0 36.9 Tm /F1 9.5 Tf 11.6 TL (Applied AI / software engineer and Master's student in AI at the University of Jyvaskyla \(expected May 2027\), with 5 years) Tj T* (building web applications, backend APIs, and internal business systems. At Konecranes I built and evaluated a) Tj T* (proof-of-concept RAG assistant \(AWS Bedrock, LangGraph, LangChain\), documented and handed over. Previously led an) Tj T* (8-person team building Dara.af and developed production ERP and logistics systems.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 42.85039 586.0087 cm
-q
-.6 w
-1 J
-.827451 .827451 .827451 RG
-n 0 0 m 509.5748 0 l S
-Q
-Q
-q
-1 0 0 1 42.85039 547.5087 cm
-q
-BT 1 0 0 1 0 25.7 Tm 11.5 TL /F2 8.8 Tf 0 0 0 rg (Applied AI, RAG & Multi-Agent Systems:) Tj /F1 8.8 Tf ( RAG | Corrective RAG \(CRAG\) | Multi-Agent Systems | Agentic Workflows |) Tj T* (LangGraph | LangChain | AWS Bedrock \(Agents & AgentCore\) | Hybrid Search \(BM25 + Dense Vectors\) | Reciprocal Rank Fusion) Tj T* (\(RRF\) | Cross-Encoder Reranking | Vector Stores \(Qdrant, ChromaDB, S3\) | LLM Evaluation) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 520.5087 cm
-q
-BT 1 0 0 1 0 14.2 Tm 11.5 TL /F2 8.8 Tf 0 0 0 rg (Backend & Data Engineering:) Tj /F1 8.8 Tf ( Python \(FastAPI, AsyncIO\) | TypeScript/JavaScript \(NestJS, Node.js, Express\) | PostgreSQL) Tj T* (\(Schema Design, Query Optimization, pgvector\) | PHP \(Laravel, Filament, Livewire\) | REST APIs | MySQL | SQLite | Redis) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 505.0087 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.5 TL /F2 8.8 Tf 0 0 0 rg (Frontend Engineering:) Tj /F1 8.8 Tf ( Next.js | React | TypeScript | Tailwind CSS | Material UI | Mantine | WebSockets | Vue.js | Nuxt.js) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 489.5087 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.5 TL /F2 8.8 Tf 0 0 0 rg (Cloud & DevOps:) Tj /F1 8.8 Tf ( AWS \(Bedrock, ECS, Amplify, RDS, S3, CloudWatch\) | Docker | CI/CD Pipelines \(GitHub Actions\) | Linux) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 474.0087 cm
-q
-BT 1 0 0 1 0 2.7 Tm 11.5 TL /F2 8.8 Tf 0 0 0 rg (AI-Assisted Development:) Tj /F1 8.8 Tf ( Claude Code | Cursor | Antigravity) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 447.0087 cm
-q
-BT 1 0 0 1 0 14.2 Tm 11.5 TL /F2 8.8 Tf 0 0 0 rg (Academic Coursework & Research:) Tj /F1 8.8 Tf ( Semantic Web \(Ontologies, RDF, OWL, SPARQL\) | PyTorch | scikit-learn | Multi-Objective) Tj T* (Optimization | Kubernetes) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 428.0087 cm
+1 0 0 1 40.01575 655.878 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (WORK EXPERIENCE) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F2 10.5 Tf 12.5 TL (SKILLS) Tj T* ET
 Q
 Q
 q
-1 0 0 1 42.85039 424.4087 cm
+1 0 0 1 40.01575 654.278 cm
 q
 .6 w
 1 J
 .827451 .827451 .827451 RG
-n 0 0 m 509.5748 0 l S
+n 0 0 m 515.2441 0 l S
 Q
 Q
 q
-1 0 0 1 42.85039 417.4087 cm
-Q
+1 0 0 1 40.01575 628.078 cm
 q
-1 0 0 1 36.6378 392.6087 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 13.2 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F2 9.2 Tf 11.6 TL (Software Development Specialist \(AI/ML\) - Fixed-Term Summer Contract) Tj T* ET
+BT 1 0 0 1 0 13.7 Tm 11.6 TL /F2 9.5 Tf 0 0 0 rg (Applied AI:) Tj /F1 9.5 Tf ( RAG & Hybrid Search \(BM25 + Dense Vectors\) | Reciprocal Rank Fusion & Cross-Encoder Reranking |) Tj T* (LangGraph | LangChain | AWS Bedrock | LLM Evaluation | Vector Stores \(Qdrant, ChromaDB, pgvector\)) Tj T* ET
 Q
 Q
 q
-1 0 0 1 412 13.2 cm
+1 0 0 1 40.01575 614.478 cm
 q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F1 9.2 Tf 11.6 TL 35.3236 0 Td (05/2026 - 08/2026) Tj T* -35.3236 0 Td ET
+BT 1 0 0 1 0 2.1 Tm 11.6 TL /F2 9.5 Tf 0 0 0 rg (Backend & Data:) Tj /F1 9.5 Tf ( Python \(FastAPI\) | TypeScript \(NestJS, Node.js\) | PHP \(Laravel\) | PostgreSQL | REST APIs) Tj T* ET
 Q
 Q
 q
-1 0 0 1 0 1 cm
+1 0 0 1 40.01575 600.878 cm
 q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F3 8.8 Tf 11.2 TL (Konecranes) Tj T* ET
+BT 1 0 0 1 0 2.1 Tm 11.6 TL /F2 9.5 Tf 0 0 0 rg (Frontend:) Tj /F1 9.5 Tf ( React | Next.js | Tailwind CSS) Tj T* ET
 Q
 Q
 q
-1 0 0 1 412 1 cm
+1 0 0 1 40.01575 587.278 cm
+q
+BT 1 0 0 1 0 2.1 Tm 11.6 TL /F2 9.5 Tf 0 0 0 rg (Cloud & Delivery:) Tj /F1 9.5 Tf ( AWS \(ECS, RDS, S3, CloudWatch\) | Docker | CI/CD \(GitHub Actions\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40.01575 569.778 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F3 8.8 Tf 11.2 TL 40.0664 0 Td (Hyvinkaa, Finland) Tj T* -40.0664 0 Td ET
+BT 1 0 0 1 0 2 Tm /F2 10.5 Tf 12.5 TL (WORK EXPERIENCE) Tj T* ET
 Q
 Q
 q
-Q
-Q
-Q
-q
-1 0 0 1 42.85039 381.1087 cm
-q
-BT 1 0 0 1 2 2.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 2.7 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Built a proof-of-concept knowledge assistant for searching technical documents in PDF, XML, and XLSX formats indexed in S3.) Tj T* -0.33 0 Td ET
-Q
-Q
-q
-1 0 0 1 42.85039 356.1087 cm
-q
-BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-BT 1 0 0 1 11 14.2 Tm .33 0 Td 11.5 TL /F1 8.8 Tf 0 0 0 rg (Tested and compared three RAG architectures using AWS Bedrock \(Agents & AgentCore\), LangChain, and LangGraph,) Tj T* -0.33 0 Td (connecting them to a shared Next.js and FastAPI web application, and evaluated retrieval quality and query latency.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 331.1087 cm
-q
-BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 14.2 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Implemented a supervisor/collaborator multi-agent workflow to break down multi-step technical queries across internal) Tj T* -0.33 0 Td (knowledge sources.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 306.1087 cm
-q
-BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 14.2 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Used PostgreSQL \(AWS RDS\) for accounts, chat sessions, and a human feedback pipeline for comparing answers across the) Tj T* -0.33 0 Td (three RAG setups during evaluation.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 281.1087 cm
-q
-BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 14.2 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Ran the POC in an AWS evaluation environment \(Amplify, ECS, RDS\) and used CloudWatch logs and error tracking to) Tj T* -0.33 0 Td (troubleshoot retrieval quality and latency bottlenecks.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 256.1087 cm
-q
-BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 14.2 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Documented the architecture, evaluation findings, limitations, and what production use would require, and handed everything) Tj T* -0.33 0 Td (over at the end of the contract. The POC was not taken into production use.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 251.1087 cm
-Q
-q
-1 0 0 1 36.6378 226.3087 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 13.2 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F2 9.2 Tf 11.6 TL (Senior Software Engineer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 412 13.2 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F1 9.2 Tf 11.6 TL 35.3236 0 Td (05/2024 - 07/2025) Tj T* -35.3236 0 Td ET
-Q
-Q
-q
-1 0 0 1 0 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F3 8.8 Tf 11.2 TL (Ramaki Group of Companies) Tj T* ET
-Q
-Q
-q
-1 0 0 1 412 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F3 8.8 Tf 11.2 TL 36.1328 0 Td (Kabul, Afghanistan) Tj T* -36.1328 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 42.85039 203.3087 cm
-q
-BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 14.2 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Led an 8-person engineering team building Dara.af, an e-commerce platform supporting hundreds of product listings and daily) Tj T* -0.33 0 Td (customer orders using Laravel, PostgreSQL, React, and Next.js.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 189.8087 cm
-q
-BT 1 0 0 1 2 2.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 2.7 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Designed and optimized normalized PostgreSQL database schemas for orders, inventory, and merchant catalogs.) Tj T* -0.33 0 Td ET
-Q
-Q
-q
-1 0 0 1 42.85039 164.8087 cm
-q
-BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 14.2 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Developed RESTful APIs and frontend features, and wrote automated unit, integration, and feature tests to prevent checkout) Tj T* -0.33 0 Td (and stock regressions.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 151.3087 cm
-q
-BT 1 0 0 1 2 2.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 2.7 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Reviewed pull requests, set team coding standards, and mentored junior developers.) Tj T* -0.33 0 Td ET
-Q
-Q
-q
-1 0 0 1 42.85039 146.3087 cm
-Q
-q
-1 0 0 1 36.6378 121.5087 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 13.2 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F2 9.2 Tf 11.6 TL (Software Engineer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 412 13.2 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F1 9.2 Tf 11.6 TL 35.3236 0 Td (09/2022 - 04/2024) Tj T* -35.3236 0 Td ET
-Q
-Q
-q
-1 0 0 1 0 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F3 8.8 Tf 11.2 TL (Peace Global Logistics) Tj T* ET
-Q
-Q
-q
-1 0 0 1 412 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F3 8.8 Tf 11.2 TL 36.1328 0 Td (Kabul, Afghanistan) Tj T* -36.1328 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 42.85039 98.50866 cm
-q
-BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 14.2 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Built core ERP modules for international logistics, shipment tracking, warehouse inventory, HR, and finance using NestJS,) Tj T* -0.33 0 Td (React, Next.js, and PostgreSQL.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 73.50866 cm
-q
-BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 14.2 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Designed relational database schemas around real-world shipment milestones and optimized SQL queries for operational) Tj T* -0.33 0 Td (reporting across high-volume shipment tables.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 48.50866 cm
-q
-BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 14.2 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Created reusable React and Tailwind CSS components, working closely with logistics and finance staff to replace manual) Tj T* -0.33 0 Td (spreadsheets with tested web workflows.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 43.50866 cm
-Q
- 
-endstream
-endobj
-15 0 obj
-<<
-/Length 10189
->>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-1 0 0 1 36.6378 779.9087 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 13.2 cm
-q
-BT 1 0 0 1 0 2.4 Tm 11.6 TL /F2 9.2 Tf 0 0 0 rg (Instructor \(Python & Machine Learning\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 412 13.2 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F1 9.2 Tf 11.6 TL 35.3236 0 Td (04/2022 - 10/2022) Tj T* -35.3236 0 Td ET
-Q
-Q
-q
-1 0 0 1 0 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F3 8.8 Tf 11.2 TL (Kabul University) Tj T* ET
-Q
-Q
-q
-1 0 0 1 412 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F3 8.8 Tf 11.2 TL 36.1328 0 Td (Kabul, Afghanistan) Tj T* -36.1328 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 42.85039 756.9087 cm
-q
-BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 14.2 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Taught introductory Python programming and machine learning basics \(data preprocessing, model training, and evaluation\) to) Tj T* -0.33 0 Td (first- and second-year undergraduate students.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 751.9087 cm
-Q
-q
-1 0 0 1 36.6378 727.1087 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 13.2 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F2 9.2 Tf 11.6 TL (Full-Stack Developer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 412 13.2 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F1 9.2 Tf 11.6 TL 35.3236 0 Td (07/2021 - 09/2022) Tj T* -35.3236 0 Td ET
-Q
-Q
-q
-1 0 0 1 0 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F3 8.8 Tf 11.2 TL (Smart Friqi) Tj T* ET
-Q
-Q
-q
-1 0 0 1 412 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F3 8.8 Tf 11.2 TL 36.1328 0 Td (Kabul, Afghanistan) Tj T* -36.1328 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 42.85039 704.1087 cm
-q
-BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 14.2 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Built ERP modules and administration dashboards using Laravel, Nuxt.js, and PostgreSQL, and added real-time status updates) Tj T* -0.33 0 Td (using WebSockets.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 699.1087 cm
-Q
-q
-1 0 0 1 36.6378 674.3087 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 13.2 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F2 9.2 Tf 11.6 TL (Web Developer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 412 13.2 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F1 9.2 Tf 11.6 TL 35.3236 0 Td (05/2021 - 07/2021) Tj T* -35.3236 0 Td ET
-Q
-Q
-q
-1 0 0 1 0 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F3 8.8 Tf 11.2 TL (TwistedBits ICT) Tj T* ET
-Q
-Q
-q
-1 0 0 1 412 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F3 8.8 Tf 11.2 TL 36.1328 0 Td (Kabul, Afghanistan) Tj T* -36.1328 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 42.85039 651.3087 cm
-q
-BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 14.2 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Built two internal management information systems using PHP, JavaScript, Laravel, and Vue.js as part of a small development) Tj T* -0.33 0 Td (team.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 632.3087 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (PROJECTS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 628.7087 cm
+1 0 0 1 40.01575 568.178 cm
 q
 .6 w
 1 J
 .827451 .827451 .827451 RG
-n 0 0 m 509.5748 0 l S
+n 0 0 m 515.2441 0 l S
 Q
 Q
 q
-1 0 0 1 36.6378 609.1087 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F2 9.2 Tf 11.6 TL (Konecranes RAG Knowledge Assistant \(Proof of Concept\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 412 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F1 9.2 Tf 11.6 TL 35.3236 0 Td (05/2026 - 08/2026) Tj T* -35.3236 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 42.85039 598.5087 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.3 Tm /F1 8.3 Tf 10.6 TL (Tech: Python, FastAPI, Next.js, PostgreSQL, AWS Bedrock, LangChain, LangGraph, RAG, AWS \(Amplify, ECS, RDS, CloudWatch\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 562.0087 cm
-q
-BT 1 0 0 1 2 25.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 25.7 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Proof-of-concept knowledge assistant for searching technical documents \(XML, PDF, XLSX\). Built a switchable backend to) Tj T* -0.33 0 Td (compare three RAG pipelines behind a shared Next.js and FastAPI interface, with multi-agent task routing and PostgreSQL) Tj T* (feedback storage, evaluated in an AWS environment and documented for handover. Not taken into production use.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 36.6378 544.4087 cm
+1 0 0 1 34.1378 538.178 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 0 1 cm
 q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F2 9.2 Tf 11.6 TL (CRAG Hybrid Retriever - Open-Source Python Retrieval Library) Tj T* ET
+BT 1 0 0 1 0 14.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Software Development Specialist \(AI/ML\) - Fixed-Term Summer Contract) Tj /F1 9.8 Tf ( - Konecranes,) Tj T* (Hyvinkaa, Finland) Tj T* ET
 Q
 Q
 q
-1 0 0 1 412 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F1 9.2 Tf 11.6 TL 89.5392 0 Td (2026) Tj T* -89.5392 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 42.85039 523.2087 cm
+1 0 0 1 417 1 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 12.9 Tm /F1 8.3 Tf 10.6 TL (Tech: Python, RAG, Corrective RAG \(CRAG\), BM25, Dense Vector Search, Reciprocal Rank Fusion \(RRF\), FlashRank \(ONNX\), Pydantic,) Tj T* (Pytest, GitHub Actions) Tj T* ET
+BT 1 0 0 1 0 2.2 Tm /F1 9.8 Tf 12 TL 30.4534 0 Td (05/2026 - 08/2026) Tj T* -30.4534 0 Td ET
 Q
 Q
 q
-1 0 0 1 42.85039 498.2087 cm
+Q
+Q
+Q
 q
-BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+1 0 0 1 40.01575 514.978 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
 0 0 0 rg
-BT 1 0 0 1 11 14.2 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Open-source Python library combining BM25 keyword search and dense vector search via Reciprocal Rank Fusion \(RRF\) so) Tj T* -0.33 0 Td (queries match both exact technical codes and semantic meaning without manual weight tuning.) Tj T* ET
+BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Built a proof-of-concept knowledge assistant for searching technical documents \(PDF, XML, XLSX indexed in S3\)) Tj T* -0.33 0 Td (behind a shared Next.js and FastAPI application.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 42.85039 461.7087 cm
+1 0 0 1 40.01575 479.178 cm
 q
-BT 1 0 0 1 2 25.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+BT 1 0 0 1 2 25.3 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+BT 1 0 0 1 11 25.3 Tm .33 0 Td 11.6 TL /F1 9.5 Tf 0 0 0 rg (Compared three RAG architectures \(AWS Bedrock Agents & AgentCore, LangChain, LangGraph\), including a) Tj T* -0.33 0 Td (supervisor/collaborator multi-agent workflow; evaluated retrieval quality and query latency with a PostgreSQL) Tj T* (human-feedback pipeline.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40.01575 454.978 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
 0 0 0 rg
-BT 1 0 0 1 11 25.7 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Added lightweight ONNX cross-encoder reranking \(FlashRank\), relevance grading to filter out low-confidence passages before) Tj T* -0.33 0 Td (LLM generation, IR evaluation metrics \(Precision@K, Recall@K, MRR, NDCG@K\), and automated GitHub Actions CI \(Pytest,) Tj T* (Ruff, Mypy\).) Tj T* ET
+BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Ran the POC in an AWS evaluation environment \(Amplify, ECS, RDS, CloudWatch\); documented the architecture,) Tj T* -0.33 0 Td (findings, limitations, and production requirements, and handed over.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 36.6378 444.1087 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 1 cm
-q
-BT 1 0 0 1 0 2.4 Tm 11.6 TL /F2 9.2 Tf 0 0 0 rg (Freight Forwarding & Logistics ERP System \(amirsahra.com\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 412 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F1 9.2 Tf 11.6 TL 35.3236 0 Td (08/2026 - 10/2026) Tj T* -35.3236 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 42.85039 433.5087 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.3 Tm /F1 8.3 Tf 10.6 TL (Tech: PHP, Laravel, Filament, Livewire, PostgreSQL, Tailwind CSS, Spatie PDF, PHPUnit) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 408.5087 cm
-q
-BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 14.2 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Web-based logistics and billing system built for an international freight forwarder, handling Master/House Bills of Lading,) Tj T* -0.33 0 Td (container manifests, server-side PDF invoice generation, and balance tracking with PHPUnit test coverage.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 36.6378 390.9087 cm
+1 0 0 1 34.1378 438.978 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 0 1 cm
 q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F2 9.2 Tf 11.6 TL (Dara.af E-Commerce Platform \(dara.af\)) Tj T* ET
+BT 1 0 0 1 0 2.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Freelance Software Engineer) Tj /F1 9.8 Tf ( - Freight Forwarding & Logistics ERP \(amirsahra.com\)) Tj T* ET
 Q
 Q
 q
-1 0 0 1 412 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F1 9.2 Tf 11.6 TL 35.3236 0 Td (05/2024 - 07/2025) Tj T* -35.3236 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 42.85039 380.3087 cm
+1 0 0 1 417 1 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2.3 Tm /F1 8.3 Tf 10.6 TL (Tech: Laravel, PostgreSQL, React, Next.js, REST APIs) Tj T* ET
+BT 1 0 0 1 0 2.2 Tm /F1 9.8 Tf 12 TL 30.4534 0 Td (08/2026 - 10/2026) Tj T* -30.4534 0 Td ET
 Q
 Q
 q
-1 0 0 1 42.85039 355.3087 cm
+Q
+Q
+Q
 q
-BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+1 0 0 1 40.01575 415.778 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
 0 0 0 rg
-BT 1 0 0 1 11 14.2 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Led an 8-engineer team building a production e-commerce marketplace with product catalogs, order tracking, merchant) Tj T* -0.33 0 Td (administration, PostgreSQL schema design, and automated checkout tests.) Tj T* ET
+BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Built a web-based logistics and billing system for an international freight forwarder: Master/House Bills of Lading,) Tj T* -0.33 0 Td (container manifests, and balance tracking.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 36.6378 337.7087 cm
+1 0 0 1 40.01575 403.178 cm
+q
+BT 1 0 0 1 2 2.1 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 2.1 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Server-side PDF invoice generation with Laravel, Filament, Livewire, and PostgreSQL, covered by PHPUnit tests.) Tj T* -0.33 0 Td ET
+Q
+Q
+q
+1 0 0 1 34.1378 387.178 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 0 1 cm
 q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F2 9.2 Tf 11.6 TL (PGL ERP System \(pglsystem.com\)) Tj T* ET
+BT 1 0 0 1 0 2.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Senior Software Engineer) Tj /F1 9.8 Tf ( - Ramaki Group of Companies, Kabul, Afghanistan) Tj T* ET
 Q
 Q
 q
-1 0 0 1 412 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F1 9.2 Tf 11.6 TL 35.3236 0 Td (09/2022 - 04/2024) Tj T* -35.3236 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 42.85039 327.1087 cm
+1 0 0 1 417 1 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2.3 Tm /F1 8.3 Tf 10.6 TL (Tech: NestJS, React, Next.js, PostgreSQL, Tailwind CSS, REST APIs) Tj T* ET
+BT 1 0 0 1 0 2.2 Tm /F1 9.8 Tf 12 TL 30.4534 0 Td (05/2024 - 07/2025) Tj T* -30.4534 0 Td ET
 Q
 Q
 q
-1 0 0 1 42.85039 302.1087 cm
+Q
+Q
+Q
 q
-BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+1 0 0 1 40.01575 363.978 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
 0 0 0 rg
-BT 1 0 0 1 11 14.2 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Internal ERP system managing international shipments, customs clearance, warehouse stock, HR, and finance workflows) Tj T* -0.33 0 Td (across company departments.) Tj T* ET
+BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Led an 8-person engineering team building Dara.af, an e-commerce platform supporting hundreds of product listings) Tj T* -0.33 0 Td (and daily customer orders \(Laravel, PostgreSQL, React, Next.js\).) Tj T* ET
 Q
 Q
 q
-1 0 0 1 42.85039 283.1087 cm
+1 0 0 1 40.01575 339.778 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Designed and optimized PostgreSQL schemas for orders, inventory, and merchant catalogs; developed RESTful APIs) Tj T* -0.33 0 Td (and frontend features.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40.01575 315.578 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Wrote automated unit, integration, and feature tests against checkout and stock regressions; reviewed pull requests, set) Tj T* -0.33 0 Td (coding standards, and mentored junior developers.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 34.1378 299.578 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (EDUCATION) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1 cm
+q
+BT 1 0 0 1 0 2.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Software Engineer) Tj /F1 9.8 Tf ( - Peace Global Logistics, Kabul, Afghanistan) Tj T* ET
 Q
 Q
 q
-1 0 0 1 42.85039 279.5087 cm
+1 0 0 1 417 1 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.2 Tm /F1 9.8 Tf 12 TL 30.4534 0 Td (09/2022 - 04/2024) Tj T* -30.4534 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 40.01575 276.378 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Built core ERP modules for international logistics, shipment tracking, warehouse inventory, HR, and finance \(NestJS,) Tj T* -0.33 0 Td (React, Next.js, PostgreSQL\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40.01575 252.178 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Designed schemas around shipment milestones and optimized SQL for operational reporting; created reusable) Tj T* -0.33 0 Td (React/Tailwind components replacing manual spreadsheet workflows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40.01575 227.978 cm
+q
+BT 1 0 0 1 0 13.7 Tm 11.6 TL /F2 9.5 Tf 0 0 0 rg (Earlier roles:) Tj /F1 9.5 Tf ( Instructor \(Python & ML\), Kabul University \(2022\); Full-Stack Developer, Smart Friqi \(2021-2022\); Web) Tj T* (Developer, TwistedBits ICT \(2021\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40.01575 210.478 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 10.5 Tf 12.5 TL (SELECTED PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40.01575 208.878 cm
 q
 .6 w
 1 J
 .827451 .827451 .827451 RG
-n 0 0 m 509.5748 0 l S
+n 0 0 m 515.2441 0 l S
 Q
 Q
 q
-1 0 0 1 42.85039 272.5087 cm
-Q
-q
-1 0 0 1 36.6378 247.7087 cm
+1 0 0 1 34.1378 189.878 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 0 13.2 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F2 9.2 Tf 11.6 TL (Master's Degree in Artificial Intelligence) Tj T* ET
-Q
-Q
-q
-1 0 0 1 412 13.2 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F1 9.2 Tf 11.6 TL 36.8692 0 Td (08/2025 - Present) Tj T* -36.8692 0 Td ET
-Q
-Q
-q
 1 0 0 1 0 1 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F3 8.8 Tf 11.2 TL (University of Jyvaskyla) Tj T* ET
+BT 1 0 0 1 0 2.2 Tm /F2 9.8 Tf 12 TL (CRAG Hybrid Retriever - Open-Source Python Retrieval Library) Tj T* ET
 Q
 Q
 q
-1 0 0 1 412 1 cm
+1 0 0 1 417 1 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F3 8.8 Tf 11.2 TL 38.1128 0 Td (Jyvaskyla, Finland) Tj T* -38.1128 0 Td ET
+BT 1 0 0 1 0 2.2 Tm /F1 9.8 Tf 12 TL 88.2048 0 Td (2026) Tj T* -88.2048 0 Td ET
 Q
 Q
 q
@@ -865,106 +400,93 @@ Q
 Q
 Q
 q
-1 0 0 1 42.85039 224.7087 cm
+1 0 0 1 40.01575 155.078 cm
 q
-BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+BT 1 0 0 1 2 25.3 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
 0 0 0 rg
-BT 1 0 0 1 11 14.2 Tm /F1 8.8 Tf 11.5 TL .33 0 Td (Currently in progress \(Expected May 2027\). Master's Thesis: Exploring LLM-assisted validation for multi-objective optimization) Tj T* -0.33 0 Td (in Finnish forest planning.) Tj T* ET
+BT 1 0 0 1 11 25.3 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Python library combining BM25 keyword search and dense vectors via Reciprocal Rank Fusion, with ONNX) Tj T* -0.33 0 Td (cross-encoder reranking \(FlashRank\), relevance grading before LLM generation, and IR metrics \(Precision@K,) Tj T* (Recall@K, MRR, NDCG@K\); CI with Pytest, Ruff, and Mypy.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 42.85039 219.7087 cm
-Q
-q
-1 0 0 1 36.6378 194.9087 cm
+1 0 0 1 34.1378 138.078 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 0 13.2 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F2 9.2 Tf 11.6 TL (Bachelor of Computer Science \(Software Engineering\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 412 13.2 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F1 9.2 Tf 11.6 TL 60.8996 0 Td (2017 - 2021) Tj T* -60.8996 0 Td ET
-Q
-Q
-q
 1 0 0 1 0 1 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F3 8.8 Tf 11.2 TL (Kabul University) Tj T* ET
+BT 1 0 0 1 0 2.2 Tm /F2 9.8 Tf 12 TL (Health Information RAG Chatbot - Academic Project) Tj T* ET
 Q
 Q
 q
-1 0 0 1 412 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.4 Tm /F3 8.8 Tf 11.2 TL 36.1328 0 Td (Kabul, Afghanistan) Tj T* -36.1328 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 42.85039 175.9087 cm
+1 0 0 1 417 1 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (LANGUAGE SKILLS) Tj T* ET
+BT 1 0 0 1 0 2.2 Tm /F1 9.8 Tf 12 TL 88.2048 0 Td (2026) Tj T* -88.2048 0 Td ET
 Q
 Q
 q
-1 0 0 1 42.85039 172.3087 cm
+Q
+Q
+Q
+q
+1 0 0 1 40.01575 114.878 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Scraped public health articles, indexed them in ChromaDB \(Python, RAG, LLM evaluation\), and tested how chunk sizes) Tj T* -0.33 0 Td (and similarity thresholds affected answer quality.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40.01575 97.37795 cm
+q
+BT 1 0 0 1 0 2 Tm 12.5 TL /F2 10.5 Tf 0 0 0 rg (EDUCATION & LANGUAGES) Tj T* ET
+Q
+Q
+q
+1 0 0 1 40.01575 95.77795 cm
 q
 .6 w
 1 J
 .827451 .827451 .827451 RG
-n 0 0 m 509.5748 0 l S
+n 0 0 m 515.2441 0 l S
 Q
 Q
 q
-1 0 0 1 42.85039 156.8087 cm
+1 0 0 1 40.01575 46.37795 cm
 q
-BT 1 0 0 1 0 2.7 Tm 11.5 TL /F1 8.8 Tf 0 0 0 rg (English \(Fluent\)  ) Tj ( ) Tj (|) Tj ( ) Tj (  Finnish \(A1, actively learning\)  ) Tj ( ) Tj (|) Tj ( ) Tj (  Persian \(Native\)) Tj T* ET
+BT 1 0 0 1 0 36.9 Tm 11.6 TL /F2 9.5 Tf 0 0 0 rg (Master's in Artificial Intelligence) Tj /F1 9.5 Tf (, University of Jyvaskyla \(08/2025 - Present, expected May 2027\). Thesis: LLM-assisted) Tj T* (validation for multi-objective optimization in forest planning.) Tj  T* /F2 9.5 Tf (Bachelor of Computer Science \(Software Engineering\)) Tj /F1 9.5 Tf (, Kabul University \(2017 - 2021\).) Tj  T* /F2 9.5 Tf (Languages:) Tj /F1 9.5 Tf ( English \(Fluent\) | Finnish \(A1, actively learning\) | Persian \(Native\)) Tj T* ET
 Q
 Q
  
 endstream
 endobj
 xref
-0 16
+0 13
 0000000000 65535 f 
 0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000512 00000 n 
-0000000685 00000 n 
-0000000880 00000 n 
-0000001060 00000 n 
-0000001175 00000 n 
-0000001416 00000 n 
-0000001622 00000 n 
-0000001692 00000 n 
-0000001988 00000 n 
-0000002055 00000 n 
-0000012620 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000500 00000 n 
+0000000672 00000 n 
+0000000866 00000 n 
+0000001045 00000 n 
+0000001286 00000 n 
+0000001355 00000 n 
+0000001651 00000 n 
+0000001711 00000 n 
 trailer
 <<
 /ID 
-[<c4c77a4cfecb916dfc9387f267a14b9a><c4c77a4cfecb916dfc9387f267a14b9a>]
+[<b8f0d2953f447a53ecfff42ec225cb6a><b8f0d2953f447a53ecfff42ec225cb6a>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 12 0 R
-/Root 11 0 R
-/Size 16
+/Info 10 0 R
+/Root 9 0 R
+/Size 13
 >>
 startxref
-22862
+12432
 %%EOF

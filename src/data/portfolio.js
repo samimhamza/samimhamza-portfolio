@@ -29,7 +29,7 @@ export const personalInfo = {
     'Hi, I’m Samim. I’m a software engineer building RAG & multi-agent systems, backend APIs, and full-stack web applications.',
   aboutIntroParagraphs: [
     "I'm a software engineer with 5 years of practical experience, currently studying for my Master's in Artificial Intelligence at the University of Jyväskylä in Finland. My background is rooted in building web applications, backend APIs, and internal business tools.",
-    "During my summer contract at Konecranes, I built and evaluated a proof-of-concept knowledge assistant for searching technical manuals and documentation. I compared three RAG approaches using AWS Bedrock, LangChain, and LangGraph behind a Next.js and FastAPI app, then documented the findings and handed the work over. The POC was not taken into production use.",
+    "During my summer contract at Konecranes, I built and evaluated a proof-of-concept knowledge assistant for searching technical manuals and documentation. I compared three RAG approaches using AWS Bedrock, LangChain, and LangGraph behind a Next.js and FastAPI app, then documented the findings and handed the work over.",
     "Before that, I led an 8-person engineering team on Dara.af (an e-commerce platform) and spent several years building ERP systems for logistics companies. I primarily write Python, TypeScript, PHP, and SQL, and I focus on clean architecture, practical tests, and building tools that make daily work easier.",
   ],
   aiAssistedStatement:
@@ -86,7 +86,7 @@ export const experience = [
       'Compared three RAG approaches using AWS Bedrock, LangChain, and LangGraph behind a shared Next.js and FastAPI web app, evaluating retrieval quality and query latency.',
       'Set up a multi-agent workflow for handling multi-step queries, with PostgreSQL storing accounts and feedback for evaluation.',
       'Ran the POC in an AWS evaluation environment (ECS, RDS, Amplify) and monitored query latency and retrieval quality using CloudWatch.',
-      'Documented the architecture, evaluation findings, limitations, and what production use would require, and handed everything over at the end of the contract. The POC was not taken into production.',
+      'Documented the architecture, evaluation findings, limitations, and what production use would require, and handed everything over at the end of the contract.',
     ],
   },
   {
@@ -195,15 +195,32 @@ export const compactSkills = [
 
 export const skillCategories = [
   {
-    title: 'Backend Engineering',
+    title: 'Applied AI',
     skills: [
-      'Python',
-      'FastAPI',
-      'TypeScript',
-      'NestJS',
-      'Node.js',
-      'PHP',
-      'Laravel',
+      'RAG & Hybrid Search (BM25 + Dense Vectors)',
+      'Reciprocal Rank Fusion & Cross-Encoder Reranking',
+      'LangGraph',
+      'LangChain',
+      'AWS Bedrock',
+      'LLM Evaluation',
+      'Vector Stores (Qdrant, ChromaDB, pgvector)',
+    ],
+    relatedProjects: [
+      { name: 'Konecranes RAG POC', href: '/projects#enterprise-rag' },
+      {
+        name: 'CRAG Hybrid Retriever',
+        href: '/projects#crag-hybrid-retriever',
+      },
+      { name: 'Health Information RAG', href: '/projects#health-rag' },
+    ],
+  },
+  {
+    title: 'Backend & Data',
+    skills: [
+      'Python (FastAPI)',
+      'TypeScript (NestJS, Node.js)',
+      'PHP (Laravel)',
+      'PostgreSQL',
       'REST APIs',
     ],
     relatedProjects: [
@@ -217,15 +234,8 @@ export const skillCategories = [
     ],
   },
   {
-    title: 'Frontend Engineering',
-    skills: [
-      'React',
-      'Next.js',
-      'Vue.js',
-      'Nuxt.js',
-      'Tailwind CSS',
-      'Material UI',
-    ],
+    title: 'Frontend',
+    skills: ['React', 'Next.js', 'Tailwind CSS'],
     relatedProjects: [
       { name: 'Dara.af E-Commerce', href: '/projects#dara-af' },
       { name: 'PGL ERP System', href: '/projects#pgl-erp' },
@@ -233,53 +243,11 @@ export const skillCategories = [
     ],
   },
   {
-    title: 'Data, Databases & Caching',
-    skills: [
-      'PostgreSQL',
-      'Relational Schema Design',
-      'Query Optimization',
-      'MySQL',
-      'SQLite',
-      'Redis',
-    ],
-    relatedProjects: [
-      { name: 'Konecranes RAG POC', href: '/projects#enterprise-rag' },
-      { name: 'Dara.af E-Commerce', href: '/projects#dara-af' },
-      { name: 'PGL ERP System', href: '/projects#pgl-erp' },
-    ],
-  },
-  {
-    title: 'Applied AI, RAG & Multi-Agent Systems',
-    skills: [
-      'RAG',
-      'Corrective RAG (CRAG)',
-      'Multi-Agent Systems',
-      'Agentic Workflows',
-      'LangChain',
-      'LangGraph',
-      'AWS Bedrock',
-      'Vector Stores (ChromaDB, Qdrant)',
-      'Reciprocal Rank Fusion (RRF)',
-      'Hybrid Search (BM25 + Dense Vectors)',
-      'Cross-Encoder Reranking',
-      'LLM Evaluation',
-    ],
-    relatedProjects: [
-      { name: 'Konecranes RAG POC', href: '/projects#enterprise-rag' },
-      {
-        name: 'CRAG Hybrid Retriever',
-        href: '/projects#crag-hybrid-retriever',
-      },
-      { name: 'Health Information RAG', href: '/projects#health-rag' },
-    ],
-  },
-  {
     title: 'Cloud & Delivery',
     skills: [
-      'AWS (Bedrock, ECS, Amplify, RDS, S3, CloudWatch)',
+      'AWS (ECS, RDS, S3, CloudWatch)',
       'Docker',
-      'CI/CD Pipelines (GitHub Actions)',
-      'Logging & Monitoring',
+      'CI/CD (GitHub Actions)',
     ],
     relatedProjects: [
       { name: 'Konecranes RAG POC', href: '/projects#enterprise-rag' },
@@ -289,29 +257,26 @@ export const skillCategories = [
       },
     ],
   },
-  {
-    title: 'AI-Assisted Development',
-    skills: ['Claude Code', 'Cursor', 'Antigravity'],
-    note: 'Used to speed up boilerplate and routine coding, while I handle system design, reviews, and tests myself.',
-    relatedProjects: [
-      { name: 'Konecranes RAG POC', href: '/projects#enterprise-rag' },
-      {
-        name: 'Freight & Logistics ERP',
-        href: '/projects#freight-logistics-erp',
-      },
-    ],
-  },
-  {
-    title: 'Academic Coursework & Research',
-    skills: [
-      'Semantic Web (Ontologies, RDF, OWL, SPARQL)',
-      'PyTorch',
-      'scikit-learn',
-      'Multi-Objective Optimization',
-      'Kubernetes',
-    ],
-    note: 'Studied through university coursework and thesis research, distinct from commercial production experience.',
-  },
+]
+
+export const alsoWorkedWith = [
+  'Vue.js',
+  'Nuxt.js',
+  'Material UI',
+  'Mantine',
+  'Filament & Livewire',
+  'MySQL',
+  'Redis',
+  'WebSockets',
+  'Claude Code & Cursor',
+]
+
+export const courseworkSkills = [
+  'PyTorch',
+  'scikit-learn',
+  'Semantic Web (Ontologies, RDF, OWL, SPARQL)',
+  'Multi-Objective Optimization',
+  'Kubernetes',
 ]
 
 export const projects = [
@@ -321,7 +286,7 @@ export const projects = [
     date: '05/2026 – 08/2026',
     context: 'Konecranes, fixed-term contract — proof of concept',
     description:
-      'A proof-of-concept knowledge assistant built at Konecranes for searching technical documents (PDFs, spreadsheets, and XML files). I compared three RAG architectures behind a Next.js and FastAPI interface, evaluated retrieval quality and latency, and documented the findings and handover. It was not taken into production use.',
+      'A proof-of-concept knowledge assistant built at Konecranes for searching technical documents (PDFs, spreadsheets, and XML files). I compared three RAG architectures behind a Next.js and FastAPI interface, evaluated retrieval quality and latency, and documented the findings and handover.',
     logo: logoKonecranes,
     tags: [
       'Python',
@@ -347,7 +312,7 @@ export const projects = [
       evaluation:
         'Ran the POC in an AWS evaluation environment (ECS and RDS), tracked query latency in CloudWatch, and assessed retrieval quality and answer relevance to compare the three approaches and identify failure modes such as chunking and exact part-code matching.',
       outcome:
-        'Delivered an evaluated proof of concept with full documentation — architecture, comparison findings, limitations, and what production use would require next — and handed it over at the end of the contract. It was not taken into production and has no current users.',
+        'Delivered an evaluated proof of concept with full documentation — architecture, comparison findings, limitations, and what production use would require next — and handed it over at the end of the contract.',
     },
   },
   {
