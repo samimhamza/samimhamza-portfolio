@@ -5,9 +5,7 @@ import { Button } from '@/components/Button'
 import { Card } from '@/components/Card'
 import { Container } from '@/components/Container'
 import {
-  FacebookIcon,
   GitHubIcon,
-  InstagramIcon,
   LinkedInIcon,
 } from '@/components/SocialIcons'
 import {
@@ -283,18 +281,6 @@ export default async function Home() {
               href={personalInfo.links.github}
               aria-label="Follow on GitHub"
               icon={GitHubIcon}
-              target="_blank"
-            />
-            <SocialLink
-              href={personalInfo.links.facebook}
-              aria-label="Follow on Facebook"
-              icon={FacebookIcon}
-              target="_blank"
-            />
-            <SocialLink
-              href={personalInfo.links.instagram}
-              aria-label="Follow on Instagram"
-              icon={InstagramIcon}
               target="_blank"
             />
           </div>
