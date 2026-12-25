@@ -40,8 +40,6 @@ export const personalInfo = {
     github: 'https://github.com/samimhamza',
     email: 'mailto:samim.hamza7@gmail.com',
     cv: '/cv',
-    facebook: 'https://www.facebook.com/ahmadsamim.hamzaei/',
-    instagram: 'https://www.instagram.com/samim.hz/',
   },
 }
 
