@@ -53,34 +53,20 @@ endobj
 9 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://amirsahra.com)
->> /Border [ 0 0 0 ] /Rect [ 338.5748 440.218 403.3724 451.978 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://pglsystem.com)
+>> /Border [ 0 0 0 ] /Rect [ 128.894 440.218 228.5698 451.978 ] /Subtype /Link /Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://dara.af)
->> /Border [ 0 0 0 ] /Rect [ 234.5817 375.778 265.7322 387.178 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://github.com/samimhamza/crag-hybrid-retriever)
+>> /Border [ 0 0 0 ] /Rect [ 34.1378 342.118 141.9574 353.878 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://pglsystem.com)
->> /Border [ 0 0 0 ] /Rect [ 128.894 300.818 228.5698 312.578 ] /Subtype /Link /Type /Annot
->>
-endobj
-12 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/samimhamza/crag-hybrid-retriever)
->> /Border [ 0 0 0 ] /Rect [ 34.1378 202.718 141.9574 214.478 ] /Subtype /Link /Type /Annot
->>
-endobj
-13 0 obj
-<<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R ] /Contents 17 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 16 0 R /Resources <<
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R ] /Contents 15 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 14 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -88,25 +74,25 @@ endobj
 >> /Type /Page
 >>
 endobj
+12 0 obj
+<<
+/PageMode /UseNone /Pages 14 0 R /Type /Catalog
+>>
+endobj
+13 0 obj
+<<
+/Author (Ahmad Samim Hamza) /CreationDate (D:20270101122918+02'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20270101122918+02'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Ahmad Samim Hamza Resume) /Trapped /False
+>>
+endobj
 14 0 obj
 <<
-/PageMode /UseNone /Pages 16 0 R /Type /Catalog
+/Count 1 /Kids [ 11 0 R ] /Type /Pages
 >>
 endobj
 15 0 obj
 <<
-/Author (Ahmad Samim Hamza) /CreationDate (D:20270101121832+02'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20270101121832+02'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Ahmad Samim Hamza Resume) /Trapped /False
->>
-endobj
-16 0 obj
-<<
-/Count 1 /Kids [ 13 0 R ] /Type /Pages
->>
-endobj
-17 0 obj
-<<
-/Length 10662
+/Length 8230
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -230,7 +216,7 @@ BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 0 1 cm
 q
-BT 1 0 0 1 0 14.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Software Development Specialist \(AI/ML\) - Fixed-Term Summer Contract) Tj /F1 9.8 Tf ( - Konecranes,) Tj T* (Hyvinkaa, Finland) Tj T* ET
+BT 1 0 0 1 0 14.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Software Development Specialist \(AI/ML\) - Summer Contract) Tj /F1 9.8 Tf ( - Konecranes, Hyvinkaa,) Tj T* (Finland) Tj T* ET
 Q
 Q
 q
@@ -275,89 +261,6 @@ BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 0 1 cm
 q
-BT 1 0 0 1 0 2.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Freelance Software Engineer) Tj /F1 9.8 Tf ( - Freight Forwarding & Logistics ERP \() Tj (amirsahra.com) Tj (\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 417 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.2 Tm /F1 9.8 Tf 12 TL 30.4534 0 Td (08/2026 - 10/2026) Tj T* -30.4534 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 40.01575 415.778 cm
-q
-BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Built a web-based logistics and billing system for an international freight forwarder: Master/House Bills of Lading,) Tj T* -0.33 0 Td (container manifests, and balance tracking.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 403.178 cm
-q
-BT 1 0 0 1 2 2.1 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 2.1 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Server-side PDF invoice generation with Laravel, Filament, Livewire, and PostgreSQL, covered by PHPUnit tests.) Tj T* -0.33 0 Td ET
-Q
-Q
-q
-1 0 0 1 34.1378 387.178 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 1 cm
-q
-BT 1 0 0 1 0 2.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Senior Software Engineer) Tj /F1 9.8 Tf ( - Ramaki Group of Companies, Kabul, Afghanistan) Tj T* ET
-Q
-Q
-q
-1 0 0 1 417 1 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.2 Tm /F1 9.8 Tf 12 TL 30.4534 0 Td (05/2024 - 07/2025) Tj T* -30.4534 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 40.01575 363.978 cm
-q
-BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-BT 1 0 0 1 11 13.7 Tm .33 0 Td 11.6 TL /F1 9.5 Tf 0 0 0 rg (Led an 8-person engineering team building ) Tj (Dara.af) Tj (, an e-commerce platform supporting hundreds of product listings) Tj T* -0.33 0 Td (and daily customer orders \(Laravel, PostgreSQL, React, Next.js\).) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 339.778 cm
-q
-BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Designed and optimized PostgreSQL schemas for orders, inventory, and merchant catalogs; developed RESTful APIs) Tj T* -0.33 0 Td (and frontend features.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 315.578 cm
-q
-BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Wrote automated unit, integration, and feature tests against checkout and stock regressions; reviewed pull requests, set) Tj T* -0.33 0 Td (coding standards, and mentored junior developers.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 34.1378 299.578 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 1 cm
-q
 BT 1 0 0 1 0 2.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Software Engineer) Tj /F1 9.8 Tf ( - ) Tj (Peace Global Logistics) Tj (, United States \(Remote\)) Tj T* ET
 Q
 Q
@@ -373,7 +276,7 @@ Q
 Q
 Q
 q
-1 0 0 1 40.01575 276.378 cm
+1 0 0 1 40.01575 415.778 cm
 q
 BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
 0 0 0 rg
@@ -381,7 +284,7 @@ BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Built core ERP modules for in
 Q
 Q
 q
-1 0 0 1 40.01575 252.178 cm
+1 0 0 1 40.01575 391.578 cm
 q
 BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
 0 0 0 rg
@@ -389,20 +292,20 @@ BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Designed schemas around shipm
 Q
 Q
 q
-1 0 0 1 40.01575 239.578 cm
+1 0 0 1 40.01575 378.978 cm
 q
 BT 1 0 0 1 0 2.1 Tm 11.6 TL /F2 9.5 Tf 0 0 0 rg (Earlier roles:) Tj /F1 9.5 Tf ( Full-Stack Developer, Smart Friqi \(2021-2022\); Web Developer, TwistedBits ICT \(2021\).) Tj T* ET
 Q
 Q
 q
-1 0 0 1 40.01575 222.078 cm
+1 0 0 1 40.01575 361.478 cm
 q
 0 0 0 rg
 BT 1 0 0 1 0 2 Tm /F2 10.5 Tf 12.5 TL (SELECTED PROJECTS) Tj T* ET
 Q
 Q
 q
-1 0 0 1 40.01575 220.478 cm
+1 0 0 1 40.01575 359.878 cm
 q
 .6 w
 1 J
@@ -411,7 +314,7 @@ n 0 0 m 515.2441 0 l S
 Q
 Q
 q
-1 0 0 1 34.1378 201.478 cm
+1 0 0 1 34.1378 340.878 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -433,7 +336,7 @@ Q
 Q
 Q
 q
-1 0 0 1 40.01575 166.678 cm
+1 0 0 1 40.01575 306.078 cm
 q
 BT 1 0 0 1 2 25.3 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
 0 0 0 rg
@@ -441,7 +344,7 @@ BT 1 0 0 1 11 25.3 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Python library combining BM25
 Q
 Q
 q
-1 0 0 1 34.1378 149.678 cm
+1 0 0 1 34.1378 289.078 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -464,7 +367,7 @@ Q
 Q
 Q
 q
-1 0 0 1 40.01575 126.478 cm
+1 0 0 1 40.01575 265.878 cm
 q
 BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
 0 0 0 rg
@@ -472,13 +375,13 @@ BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Scraped public health article
 Q
 Q
 q
-1 0 0 1 40.01575 108.978 cm
+1 0 0 1 40.01575 248.378 cm
 q
 BT 1 0 0 1 0 2 Tm 12.5 TL /F2 10.5 Tf 0 0 0 rg (EDUCATION & LANGUAGES) Tj T* ET
 Q
 Q
 q
-1 0 0 1 40.01575 107.378 cm
+1 0 0 1 40.01575 246.778 cm
 q
 .6 w
 1 J
@@ -487,7 +390,7 @@ n 0 0 m 515.2441 0 l S
 Q
 Q
 q
-1 0 0 1 40.01575 57.97795 cm
+1 0 0 1 40.01575 197.378 cm
 q
 BT 1 0 0 1 0 36.9 Tm 11.6 TL /F2 9.5 Tf 0 0 0 rg (Master's in Artificial Intelligence) Tj /F1 9.5 Tf (, University of Jyvaskyla \(08/2025 - Present, expected May 2027\). Thesis: LLM-assisted) Tj T* (validation for multi-objective optimization in forest planning.) Tj  T* /F2 9.5 Tf (Bachelor of Computer Science \(Software Engineering\)) Tj /F1 9.5 Tf (, Kabul University \(2017 - 2021\).) Tj  T* /F2 9.5 Tf (Languages:) Tj /F1 9.5 Tf ( English \(Fluent\) | Finnish \(A1, actively learning\) | Persian \(Native\)) Tj T* ET
 Q
@@ -496,7 +399,7 @@ Q
 endstream
 endobj
 xref
-0 18
+0 16
 0000000000 65535 f 
 0000000061 00000 n 
 0000000102 00000 n 
@@ -507,24 +410,22 @@ xref
 0000000839 00000 n 
 0000001033 00000 n 
 0000001212 00000 n 
-0000001383 00000 n 
-0000001549 00000 n 
-0000001720 00000 n 
-0000001921 00000 n 
-0000002196 00000 n 
-0000002266 00000 n 
-0000002562 00000 n 
-0000002623 00000 n 
+0000001382 00000 n 
+0000001583 00000 n 
+0000001844 00000 n 
+0000001914 00000 n 
+0000002210 00000 n 
+0000002271 00000 n 
 trailer
 <<
 /ID 
-[<dfd33bbd0c28b64b61823ae180c2e5e1><dfd33bbd0c28b64b61823ae180c2e5e1>]
+[<f8d3a82c63bfc97873e0789532b2742a><f8d3a82c63bfc97873e0789532b2742a>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 15 0 R
-/Root 14 0 R
-/Size 18
+/Info 13 0 R
+/Root 12 0 R
+/Size 16
 >>
 startxref
-13338
+10553
 %%EOF

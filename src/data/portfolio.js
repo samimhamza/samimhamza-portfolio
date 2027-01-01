@@ -72,7 +72,7 @@ export const capabilities = [
 export const experience = [
   {
     company: 'Konecranes',
-    role: 'Software Development Specialist (AI/ML) – Fixed-Term Summer Contract',
+    role: 'Software Development Specialist (AI/ML) – Summer Contract',
     period: '05/2026 – 08/2026',
     start: '05/2026',
     end: '08/2026',
@@ -289,7 +289,7 @@ export const projects = [
     caseStudy: {
       problem:
         'Engineers and operational staff spent too much time manually digging through internal manuals, spreadsheets, and XML specs to find technical details.',
-      role: 'Software Development Specialist (AI/ML) – Fixed-Term Summer Contract. I handled the research, backend implementation, UI integration, evaluation, and documentation.',
+      role: 'Software Development Specialist (AI/ML) – Summer Contract. I handled the research, backend implementation, UI integration, evaluation, and documentation.',
       architecture:
         'A Next.js chat frontend connected to a FastAPI backend. The retrieval system tested AWS Bedrock, LangChain, and LangGraph pipelines reading from an S3 document store. PostgreSQL handled authentication, chat history, and thumbs up/down feedback used for evaluation.',
       decisions:

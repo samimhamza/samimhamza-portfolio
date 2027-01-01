@@ -92,7 +92,7 @@ for label, items in [
     story.append(Paragraph("<b>%s:</b> %s" % (label, items), sBody))
 
 heading("WORK EXPERIENCE")
-job("Software Development Specialist (AI/ML) - Fixed-Term Summer Contract", "05/2026 - 08/2026",
+job("Software Development Specialist (AI/ML) - Summer Contract", "05/2026 - 08/2026",
     "Konecranes", "Hyvinkaa, Finland", [
         "Built a proof-of-concept knowledge assistant for searching technical documents (PDF, XML, XLSX "
         "indexed in S3) behind a shared Next.js and FastAPI application.",
@@ -102,21 +102,6 @@ job("Software Development Specialist (AI/ML) - Fixed-Term Summer Contract", "05/
         "Ran the POC in an AWS evaluation environment (Amplify, ECS, RDS, CloudWatch); documented the "
         "architecture, findings, limitations, and production requirements, and handed over.",
     ])
-job("Freelance Software Engineer", "08/2026 - 10/2026",
-    "Freight Forwarding &amp; Logistics ERP (<a href=\"https://amirsahra.com\">amirsahra.com</a>)", "", [
-        "Built a web-based logistics and billing system for an international freight forwarder: "
-        "Master/House Bills of Lading, container manifests, and balance tracking.",
-        "Server-side PDF invoice generation with Laravel, Filament, Livewire, and PostgreSQL, covered by "
-        "PHPUnit tests.",
-    ])
-job("Senior Software Engineer", "05/2024 - 07/2025", "Ramaki Group of Companies", "Kabul, Afghanistan", [
-    "Led an 8-person engineering team building <a href=\"https://dara.af\">Dara.af</a>, an e-commerce platform supporting hundreds of "
-    "product listings and daily customer orders (Laravel, PostgreSQL, React, Next.js).",
-    "Designed and optimized PostgreSQL schemas for orders, inventory, and merchant catalogs; developed "
-    "RESTful APIs and frontend features.",
-    "Wrote automated unit, integration, and feature tests against checkout and stock regressions; "
-    "reviewed pull requests, set coding standards, and mentored junior developers.",
-])
 job("Software Engineer", "09/2022 - 04/2024", "<a href=\"https://pglsystem.com\">Peace Global Logistics</a>", "United States (Remote)", [
     "Built core ERP modules for international logistics, shipment tracking, warehouse inventory, HR, and "
     "finance (NestJS, React, Next.js, PostgreSQL).",
