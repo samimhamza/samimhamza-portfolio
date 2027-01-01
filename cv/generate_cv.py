@@ -117,7 +117,7 @@ job("Senior Software Engineer", "05/2024 - 07/2025", "Ramaki Group of Companies"
     "Wrote automated unit, integration, and feature tests against checkout and stock regressions; "
     "reviewed pull requests, set coding standards, and mentored junior developers.",
 ])
-job("Software Engineer", "09/2022 - 04/2024", "Peace Global Logistics", "Kabul, Afghanistan", [
+job("Software Engineer", "09/2022 - 04/2024", "Peace Global Logistics", "United States (Remote)", [
     "Built core ERP modules for international logistics, shipment tracking, warehouse inventory, HR, and "
     "finance (NestJS, React, Next.js, PostgreSQL).",
     "Designed schemas around shipment milestones and optimized SQL for operational reporting; created "
