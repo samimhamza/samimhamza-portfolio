@@ -490,10 +490,6 @@ export const projects = [
     context: 'Peace Global Logistics',
     description:
       'A website and inventory management system for a used car dealership. Built with Laravel, Next.js, Material UI, and MySQL.',
-    link: {
-      href: 'https://unitedtradingcars.com/',
-      label: 'unitedtradingcars.com',
-    },
     logo: unitedLogo,
     tags: ['Next.js', 'Laravel', 'Material UI', 'MySQL'],
     categories: ['fullstack', 'backend'],
@@ -506,10 +502,6 @@ export const projects = [
     context: 'Non-profit client project',
     description:
       'An open-source administration tool built for a local non-profit organization to track donations and relief distribution. Built with React and Mantine UI.',
-    link: {
-      href: 'https://github.com/samimhamza/gpf_frontend_mantine',
-      label: 'github.com/samimhamza/gpf_frontend_mantine',
-    },
     logo: logoGPF,
     tags: ['React', 'Mantine', 'REST API'],
     categories: ['fullstack'],
@@ -522,10 +514,6 @@ export const projects = [
     context: 'Smart Friqi',
     description:
       'An inventory and sales management tool built for a regional trading company using Laravel, Nuxt.js, and PostgreSQL.',
-    link: {
-      href: 'https://github.com/samimhamza/teebalhoorfrontend',
-      label: 'github.com/samimhamza/teebalhoorfrontend',
-    },
     logo: logoTeebAlhoor,
     tags: ['Laravel', 'Nuxt.js', 'Vue.js', 'PostgreSQL'],
     categories: ['fullstack', 'backend'],
@@ -538,10 +526,6 @@ export const projects = [
     context: 'Peace Global Logistics',
     description:
       'A website built for the technology branch of Peace Global Logistics using Next.js, React, and Tailwind CSS.',
-    link: {
-      href: 'https://peaceglobaltech.com/',
-      label: 'peaceglobaltech.com',
-    },
     logo: logoPGT,
     tags: ['Next.js', 'React', 'Tailwind CSS'],
     categories: ['fullstack'],
