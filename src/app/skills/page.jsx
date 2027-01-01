@@ -99,7 +99,7 @@ export default function Skills() {
           </span>
           <span className="text-zinc-600 dark:text-zinc-400">
             {courseworkSkills.join(', ')} — studied through university
-            coursework and thesis research, distinct from commercial
+            coursework and thesis research, distinct from production/work
             experience.
           </span>
         </p>
