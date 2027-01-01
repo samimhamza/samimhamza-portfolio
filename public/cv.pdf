@@ -60,7 +60,7 @@ endobj
 endobj
 10 0 obj
 <<
-/Author (Ahmad Samim Hamza) /CreationDate (D:20270101114144+02'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20270101114144+02'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (Ahmad Samim Hamza) /CreationDate (D:20270101120135+02'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20270101120135+02'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (\(unspecified\)) /Title (Ahmad Samim Hamza Resume) /Trapped /False
 >>
 endobj
@@ -71,7 +71,7 @@ endobj
 endobj
 12 0 obj
 <<
-/Length 10674
+/Length 10608
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -355,20 +355,20 @@ BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Designed schemas around shipm
 Q
 Q
 q
-1 0 0 1 40.01575 227.978 cm
+1 0 0 1 40.01575 239.578 cm
 q
-BT 1 0 0 1 0 13.7 Tm 11.6 TL /F2 9.5 Tf 0 0 0 rg (Earlier roles:) Tj /F1 9.5 Tf ( Instructor \(Python & ML\), Kabul University \(2022\); Full-Stack Developer, Smart Friqi \(2021-2022\); Web) Tj T* (Developer, TwistedBits ICT \(2021\).) Tj T* ET
+BT 1 0 0 1 0 2.1 Tm 11.6 TL /F2 9.5 Tf 0 0 0 rg (Earlier roles:) Tj /F1 9.5 Tf ( Full-Stack Developer, Smart Friqi \(2021-2022\); Web Developer, TwistedBits ICT \(2021\).) Tj T* ET
 Q
 Q
 q
-1 0 0 1 40.01575 210.478 cm
+1 0 0 1 40.01575 222.078 cm
 q
 0 0 0 rg
 BT 1 0 0 1 0 2 Tm /F2 10.5 Tf 12.5 TL (SELECTED PROJECTS) Tj T* ET
 Q
 Q
 q
-1 0 0 1 40.01575 208.878 cm
+1 0 0 1 40.01575 220.478 cm
 q
 .6 w
 1 J
@@ -377,7 +377,7 @@ n 0 0 m 515.2441 0 l S
 Q
 Q
 q
-1 0 0 1 34.1378 189.878 cm
+1 0 0 1 34.1378 201.478 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -400,7 +400,7 @@ Q
 Q
 Q
 q
-1 0 0 1 40.01575 155.078 cm
+1 0 0 1 40.01575 166.678 cm
 q
 BT 1 0 0 1 2 25.3 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
 0 0 0 rg
@@ -408,7 +408,7 @@ BT 1 0 0 1 11 25.3 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Python library combining BM25
 Q
 Q
 q
-1 0 0 1 34.1378 138.078 cm
+1 0 0 1 34.1378 149.678 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -431,7 +431,7 @@ Q
 Q
 Q
 q
-1 0 0 1 40.01575 114.878 cm
+1 0 0 1 40.01575 126.478 cm
 q
 BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
 0 0 0 rg
@@ -439,13 +439,13 @@ BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Scraped public health article
 Q
 Q
 q
-1 0 0 1 40.01575 97.37795 cm
+1 0 0 1 40.01575 108.978 cm
 q
 BT 1 0 0 1 0 2 Tm 12.5 TL /F2 10.5 Tf 0 0 0 rg (EDUCATION & LANGUAGES) Tj T* ET
 Q
 Q
 q
-1 0 0 1 40.01575 95.77795 cm
+1 0 0 1 40.01575 107.378 cm
 q
 .6 w
 1 J
@@ -454,7 +454,7 @@ n 0 0 m 515.2441 0 l S
 Q
 Q
 q
-1 0 0 1 40.01575 46.37795 cm
+1 0 0 1 40.01575 57.97795 cm
 q
 BT 1 0 0 1 0 36.9 Tm 11.6 TL /F2 9.5 Tf 0 0 0 rg (Master's in Artificial Intelligence) Tj /F1 9.5 Tf (, University of Jyvaskyla \(08/2025 - Present, expected May 2027\). Thesis: LLM-assisted) Tj T* (validation for multi-objective optimization in forest planning.) Tj  T* /F2 9.5 Tf (Bachelor of Computer Science \(Software Engineering\)) Tj /F1 9.5 Tf (, Kabul University \(2017 - 2021\).) Tj  T* /F2 9.5 Tf (Languages:) Tj /F1 9.5 Tf ( English \(Fluent\) | Finnish \(A1, actively learning\) | Persian \(Native\)) Tj T* ET
 Q
@@ -480,7 +480,7 @@ xref
 trailer
 <<
 /ID 
-[<853ab1b65c507c2601ace005258402a8><853ab1b65c507c2601ace005258402a8>]
+[<cc94d3d0ec8017dcd6dedd5058d1ba0b><cc94d3d0ec8017dcd6dedd5058d1ba0b>]
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 10 0 R
@@ -488,5 +488,5 @@ trailer
 /Size 13
 >>
 startxref
-12438
+12372
 %%EOF

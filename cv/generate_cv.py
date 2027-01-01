@@ -124,7 +124,7 @@ job("Software Engineer", "09/2022 - 04/2024", "Peace Global Logistics", "United 
     "reusable React/Tailwind components replacing manual spreadsheet workflows.",
 ])
 story.append(Paragraph(
-    "<b>Earlier roles:</b> Instructor (Python &amp; ML), Kabul University (2022); Full-Stack Developer, "
+    "<b>Earlier roles:</b> Full-Stack Developer, "
     "Smart Friqi (2021-2022); Web Developer, TwistedBits ICT (2021).", sBody))
 
 heading("SELECTED PROJECTS")
