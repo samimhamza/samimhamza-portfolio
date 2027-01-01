@@ -61,7 +61,7 @@ story.append(Paragraph("Ahmad Samim Hamza", sName))
 story.append(Paragraph("Software Engineer | Applied AI", sTitle))
 story.append(Paragraph(
     '<a href="mailto:samim.hamza7@gmail.com">samim.hamza7@gmail.com</a> | <a href="tel:+358449543211">+358 449543211</a> | '
-    'Jyvaskyla, Finland | <a href="https://samimhamza.com">samimhamza.com</a>', sContact))
+    'Jyväskylä, Finland | <a href="https://samimhamza.com">samimhamza.com</a>', sContact))
 story.append(Paragraph(
     '<a href="https://www.linkedin.com/in/ahmadsamimhamza/">linkedin.com/in/ahmadsamimhamza</a> | '
     '<a href="https://github.com/samimhamza">github.com/samimhamza</a>', sContact))
@@ -71,7 +71,7 @@ story.append(Paragraph(
 
 heading("ABOUT ME")
 story.append(Paragraph(
-    "Applied AI / software engineer and Master's student in AI at the University of Jyvaskyla (expected "
+    "Applied AI / software engineer and Master's student in AI at the University of Jyväskylä (expected "
     "May 2027), with 5 years building web applications, backend APIs, and internal business systems. At "
     "Konecranes I built and evaluated a proof-of-concept RAG assistant (AWS Bedrock, LangGraph, "
     "LangChain), documented and handed over. Previously led an 8-person "
@@ -93,7 +93,7 @@ for label, items in [
 
 heading("WORK EXPERIENCE")
 job("Software Development Specialist (AI/ML) - Summer Contract", "05/2026 - 08/2026",
-    "Konecranes", "Hyvinkaa, Finland", [
+    "Konecranes", "Hyvinkää, Finland", [
         "Built a proof-of-concept knowledge assistant for searching technical documents (PDF, XML, XLSX "
         "indexed in S3) behind a shared Next.js and FastAPI application.",
         "Compared three RAG architectures (AWS Bedrock Agents &amp; AgentCore, LangChain, LangGraph), "
@@ -135,7 +135,7 @@ for name, period, tech, bullets in [
 
 heading("EDUCATION &amp; LANGUAGES")
 story.append(Paragraph(
-    "<b>Master's in Artificial Intelligence</b>, University of Jyvaskyla (08/2025 - Present, expected "
+    "<b>Master's in Artificial Intelligence</b>, University of Jyväskylä (08/2025 - Present, expected "
     "May 2027). Thesis: LLM-assisted validation for multi-objective optimization in forest planning.<br/>"
     "<b>Bachelor of Computer Science (Software Engineering)</b>, Kabul University (2017 - 2021).<br/>"
     "<b>Languages:</b> English (Fluent) | Finnish (A1, actively learning) | Persian (Native)", sBody))

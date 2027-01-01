@@ -81,7 +81,7 @@ endobj
 endobj
 13 0 obj
 <<
-/Author (Ahmad Samim Hamza) /CreationDate (D:20270101122918+02'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20270101122918+02'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (Ahmad Samim Hamza) /CreationDate (D:20270101123030+02'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20270101123030+02'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (\(unspecified\)) /Title (Ahmad Samim Hamza Resume) /Trapped /False
 >>
 endobj
@@ -92,7 +92,7 @@ endobj
 endobj
 15 0 obj
 <<
-/Length 8230
+/Length 8254
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -113,7 +113,7 @@ Q
 q
 1 0 0 1 40.01575 765.878 cm
 q
-BT 1 0 0 1 0 3 Tm 83.86355 0 Td 12 TL /F1 9 Tf 0 0 0 rg (samim.hamza7@gmail.com) Tj ( | ) Tj (+358 449543211) Tj ( | Jyvaskyla, Finland | ) Tj (samimhamza.com) Tj T* -83.86355 0 Td ET
+BT 1 0 0 1 0 3 Tm 83.86355 0 Td 12 TL /F1 9 Tf 0 0 0 rg (samim.hamza7@gmail.com) Tj ( | ) Tj (+358 449543211) Tj ( | Jyv\344skyl\344, Finland | ) Tj (samimhamza.com) Tj T* -83.86355 0 Td ET
 Q
 Q
 q
@@ -149,7 +149,7 @@ q
 1 0 0 1 40.01575 673.378 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 36.9 Tm /F1 9.5 Tf 11.6 TL (Applied AI / software engineer and Master's student in AI at the University of Jyvaskyla \(expected May 2027\), with 5 years) Tj T* (building web applications, backend APIs, and internal business systems. At Konecranes I built and evaluated a) Tj T* (proof-of-concept RAG assistant \(AWS Bedrock, LangGraph, LangChain\), documented and handed over. Previously led an) Tj T* (8-person team building Dara.af and developed production ERP and logistics systems.) Tj T* ET
+BT 1 0 0 1 0 36.9 Tm /F1 9.5 Tf 11.6 TL (Applied AI / software engineer and Master's student in AI at the University of Jyv\344skyl\344 \(expected May 2027\), with 5 years) Tj T* (building web applications, backend APIs, and internal business systems. At Konecranes I built and evaluated a) Tj T* (proof-of-concept RAG assistant \(AWS Bedrock, LangGraph, LangChain\), documented and handed over. Previously led an) Tj T* (8-person team building Dara.af and developed production ERP and logistics systems.) Tj T* ET
 Q
 Q
 q
@@ -216,7 +216,7 @@ BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 0 1 cm
 q
-BT 1 0 0 1 0 14.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Software Development Specialist \(AI/ML\) - Summer Contract) Tj /F1 9.8 Tf ( - Konecranes, Hyvinkaa,) Tj T* (Finland) Tj T* ET
+BT 1 0 0 1 0 14.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Software Development Specialist \(AI/ML\) - Summer Contract) Tj /F1 9.8 Tf ( - Konecranes, Hyvink\344\344,) Tj T* (Finland) Tj T* ET
 Q
 Q
 q
@@ -392,7 +392,7 @@ Q
 q
 1 0 0 1 40.01575 197.378 cm
 q
-BT 1 0 0 1 0 36.9 Tm 11.6 TL /F2 9.5 Tf 0 0 0 rg (Master's in Artificial Intelligence) Tj /F1 9.5 Tf (, University of Jyvaskyla \(08/2025 - Present, expected May 2027\). Thesis: LLM-assisted) Tj T* (validation for multi-objective optimization in forest planning.) Tj  T* /F2 9.5 Tf (Bachelor of Computer Science \(Software Engineering\)) Tj /F1 9.5 Tf (, Kabul University \(2017 - 2021\).) Tj  T* /F2 9.5 Tf (Languages:) Tj /F1 9.5 Tf ( English \(Fluent\) | Finnish \(A1, actively learning\) | Persian \(Native\)) Tj T* ET
+BT 1 0 0 1 0 36.9 Tm 11.6 TL /F2 9.5 Tf 0 0 0 rg (Master's in Artificial Intelligence) Tj /F1 9.5 Tf (, University of Jyv\344skyl\344 \(08/2025 - Present, expected May 2027\). Thesis: LLM-assisted) Tj T* (validation for multi-objective optimization in forest planning.) Tj  T* /F2 9.5 Tf (Bachelor of Computer Science \(Software Engineering\)) Tj /F1 9.5 Tf (, Kabul University \(2017 - 2021\).) Tj  T* /F2 9.5 Tf (Languages:) Tj /F1 9.5 Tf ( English \(Fluent\) | Finnish \(A1, actively learning\) | Persian \(Native\)) Tj T* ET
 Q
 Q
  
@@ -419,7 +419,7 @@ xref
 trailer
 <<
 /ID 
-[<f8d3a82c63bfc97873e0789532b2742a><f8d3a82c63bfc97873e0789532b2742a>]
+[<3f5e8941d0c736e466047c5c2882aa78><3f5e8941d0c736e466047c5c2882aa78>]
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 13 0 R
@@ -427,5 +427,5 @@ trailer
 /Size 16
 >>
 startxref
-10553
+10577
 %%EOF
