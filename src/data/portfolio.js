@@ -244,6 +244,7 @@ export const skillCategories = [
 ]
 
 export const alsoWorkedWith = [
+  'Django',
   'Vue.js',
   'Nuxt.js',
   'Material UI',
