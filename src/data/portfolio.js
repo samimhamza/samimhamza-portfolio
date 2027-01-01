@@ -107,7 +107,7 @@ export const experience = [
     period: '09/2022 – 04/2024',
     start: '09/2022',
     end: '04/2024',
-    location: 'Kabul, Afghanistan',
+    location: 'United States (Remote)',
     logo: logoPGL,
     bullets: [
       'Built core modules for an internal ERP system handling logistics, shipments, HR, and finance.',
