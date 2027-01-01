@@ -25,27 +25,62 @@ endobj
 5 0 obj
 <<
 /A <<
+/S /URI /Type /Action /URI (tel:+358449543211)
+>> /Border [ 0 0 0 ] /Rect [ 242.3733 767.078 310.1793 777.878 ] /Subtype /Link /Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/A <<
 /S /URI /Type /Action /URI (https://samimhamza.com)
 >> /Border [ 0 0 0 ] /Rect [ 398.3883 767.078 471.3963 777.878 ] /Subtype /Link /Type /Annot
 >>
 endobj
-6 0 obj
+7 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://www.linkedin.com/in/ahmadsamimhamza/)
 >> /Border [ 0 0 0 ] /Rect [ 172.4343 755.078 315.4713 765.878 ] /Subtype /Link /Type /Annot
 >>
 endobj
-7 0 obj
+8 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://github.com/samimhamza)
 >> /Border [ 0 0 0 ] /Rect [ 322.8153 755.078 422.8413 765.878 ] /Subtype /Link /Type /Annot
 >>
 endobj
-8 0 obj
+9 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R ] /Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 11 0 R /Resources <<
+/A <<
+/S /URI /Type /Action /URI (https://amirsahra.com)
+>> /Border [ 0 0 0 ] /Rect [ 338.5748 440.218 403.3724 451.978 ] /Subtype /Link /Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://dara.af)
+>> /Border [ 0 0 0 ] /Rect [ 234.5817 375.778 265.7322 387.178 ] /Subtype /Link /Type /Annot
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://pglsystem.com)
+>> /Border [ 0 0 0 ] /Rect [ 128.894 300.818 228.5698 312.578 ] /Subtype /Link /Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/samimhamza/crag-hybrid-retriever)
+>> /Border [ 0 0 0 ] /Rect [ 34.1378 202.718 141.9574 214.478 ] /Subtype /Link /Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R ] /Contents 17 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 16 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -53,25 +88,25 @@ endobj
 >> /Type /Page
 >>
 endobj
-9 0 obj
+14 0 obj
 <<
-/PageMode /UseNone /Pages 11 0 R /Type /Catalog
+/PageMode /UseNone /Pages 16 0 R /Type /Catalog
 >>
 endobj
-10 0 obj
+15 0 obj
 <<
-/Author (Ahmad Samim Hamza) /CreationDate (D:20270101120135+02'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20270101120135+02'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (Ahmad Samim Hamza) /CreationDate (D:20270101121832+02'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20270101121832+02'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (\(unspecified\)) /Title (Ahmad Samim Hamza Resume) /Trapped /False
 >>
 endobj
-11 0 obj
+16 0 obj
 <<
-/Count 1 /Kids [ 8 0 R ] /Type /Pages
+/Count 1 /Kids [ 13 0 R ] /Type /Pages
 >>
 endobj
-12 0 obj
+17 0 obj
 <<
-/Length 10608
+/Length 10662
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -92,7 +127,7 @@ Q
 q
 1 0 0 1 40.01575 765.878 cm
 q
-BT 1 0 0 1 0 3 Tm 83.86355 0 Td 12 TL /F1 9 Tf 0 0 0 rg (samim.hamza7@gmail.com) Tj ( | +358 449543211 | Jyvaskyla, Finland | ) Tj (samimhamza.com) Tj T* -83.86355 0 Td ET
+BT 1 0 0 1 0 3 Tm 83.86355 0 Td 12 TL /F1 9 Tf 0 0 0 rg (samim.hamza7@gmail.com) Tj ( | ) Tj (+358 449543211) Tj ( | Jyvaskyla, Finland | ) Tj (samimhamza.com) Tj T* -83.86355 0 Td ET
 Q
 Q
 q
@@ -240,7 +275,7 @@ BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 0 1 cm
 q
-BT 1 0 0 1 0 2.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Freelance Software Engineer) Tj /F1 9.8 Tf ( - Freight Forwarding & Logistics ERP \(amirsahra.com\)) Tj T* ET
+BT 1 0 0 1 0 2.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Freelance Software Engineer) Tj /F1 9.8 Tf ( - Freight Forwarding & Logistics ERP \() Tj (amirsahra.com) Tj (\)) Tj T* ET
 Q
 Q
 q
@@ -296,8 +331,7 @@ q
 1 0 0 1 40.01575 363.978 cm
 q
 BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-0 0 0 rg
-BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Led an 8-person engineering team building Dara.af, an e-commerce platform supporting hundreds of product listings) Tj T* -0.33 0 Td (and daily customer orders \(Laravel, PostgreSQL, React, Next.js\).) Tj T* ET
+BT 1 0 0 1 11 13.7 Tm .33 0 Td 11.6 TL /F1 9.5 Tf 0 0 0 rg (Led an 8-person engineering team building ) Tj (Dara.af) Tj (, an e-commerce platform supporting hundreds of product listings) Tj T* -0.33 0 Td (and daily customer orders \(Laravel, PostgreSQL, React, Next.js\).) Tj T* ET
 Q
 Q
 q
@@ -324,7 +358,7 @@ BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 0 1 cm
 q
-BT 1 0 0 1 0 2.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Software Engineer) Tj /F1 9.8 Tf ( - Peace Global Logistics, United States \(Remote\)) Tj T* ET
+BT 1 0 0 1 0 2.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Software Engineer) Tj /F1 9.8 Tf ( - ) Tj (Peace Global Logistics) Tj (, United States \(Remote\)) Tj T* ET
 Q
 Q
 q
@@ -384,8 +418,7 @@ BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 0 1 cm
 q
-0 0 0 rg
-BT 1 0 0 1 0 2.2 Tm /F2 9.8 Tf 12 TL (CRAG Hybrid Retriever - Open-Source Python Retrieval Library) Tj T* ET
+BT 1 0 0 1 0 2.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (CRAG Hybrid Retriever) Tj ( - Open-Source Python Retrieval Library) Tj T* ET
 Q
 Q
 q
@@ -463,30 +496,35 @@ Q
 endstream
 endobj
 xref
-0 13
+0 18
 0000000000 65535 f 
 0000000061 00000 n 
 0000000102 00000 n 
 0000000209 00000 n 
 0000000321 00000 n 
 0000000500 00000 n 
-0000000672 00000 n 
-0000000866 00000 n 
-0000001045 00000 n 
-0000001286 00000 n 
-0000001355 00000 n 
-0000001651 00000 n 
-0000001711 00000 n 
+0000000667 00000 n 
+0000000839 00000 n 
+0000001033 00000 n 
+0000001212 00000 n 
+0000001383 00000 n 
+0000001549 00000 n 
+0000001720 00000 n 
+0000001921 00000 n 
+0000002196 00000 n 
+0000002266 00000 n 
+0000002562 00000 n 
+0000002623 00000 n 
 trailer
 <<
 /ID 
-[<cc94d3d0ec8017dcd6dedd5058d1ba0b><cc94d3d0ec8017dcd6dedd5058d1ba0b>]
+[<dfd33bbd0c28b64b61823ae180c2e5e1><dfd33bbd0c28b64b61823ae180c2e5e1>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 10 0 R
-/Root 9 0 R
-/Size 13
+/Info 15 0 R
+/Root 14 0 R
+/Size 18
 >>
 startxref
-12372
+13338
 %%EOF

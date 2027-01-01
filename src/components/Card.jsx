@@ -14,11 +14,12 @@ function ChevronRightIcon(props) {
   )
 }
 
-export function Card({ as, className, children }) {
+export function Card({ as, className, children, ...props }) {
   let Component = as ?? 'div'
 
   return (
     <Component
+      {...props}
       className={clsx(className, 'group relative flex flex-col items-start')}
     >
       {children}

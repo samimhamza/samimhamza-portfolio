@@ -8,7 +8,7 @@ import logoGPF from '@/images/logos/gpf_logo.png'
 import logoTeebAlhoor from '@/images/logos/teebalhoor.svg'
 import logoTglSupplies from '@/images/logos/tglsupplies.png'
 import logoPGT from '@/images/logos/pgt.png'
-import logoPlanetaria from '@/images/logos/planetaria.svg'
+import logoHealthRAG from '@/images/logos/health_rag.svg'
 import logoAmirSahra from '@/images/logos/amirsahra.svg'
 import logoCRAG from '@/images/logos/crag.svg'
 
@@ -32,7 +32,7 @@ export const personalInfo = {
     "Before that, I led an 8-person engineering team on Dara.af (an e-commerce platform) and spent several years building ERP systems for logistics companies. I primarily write Python, TypeScript, PHP, and SQL, and I focus on clean architecture, practical tests, and building tools that make daily work easier.",
   ],
   aiAssistedStatement:
-    'I use tools like Cursor and Claude Code to speed up routine development, while handling all the system design, code reviews, and testing myself.',
+    'I use Cursor and Claude Code to accelerate implementation, while owning system design, code review, and test verification.',
   links: {
     website: 'https://www.samimhamza.com/',
     linkedin: 'https://www.linkedin.com/in/ahmadsamimhamza/',
@@ -63,7 +63,7 @@ export const capabilities = [
   },
   {
     title: 'Cloud & Deployment',
-    description: 'Containerization, AWS deployment, CI/CD, and basic monitoring.',
+    description: 'Containerization, AWS deployment, CI/CD, and CloudWatch logging and monitoring.',
     projectLink: '/projects#enterprise-rag',
     projectLabel: 'AWS Cloud Delivery',
   },
@@ -306,7 +306,7 @@ export const projects = [
     context:
       'Open-source library · Master’s Thesis R&D, University of Jyväskylä',
     description:
-      'An open-source Python library for hybrid search and retrieval. It combines BM25 keyword search, dense vector embeddings, and cross-encoder reranking to find relevant documents even when queries contain exact codes or uncommon terms. It also includes basic self-check logic to filter out irrelevant passages before passing them to an LLM.',
+      'An open-source Python library for hybrid search and retrieval. It combines BM25 keyword search, dense vector embeddings, and cross-encoder reranking to find relevant documents even when queries contain exact codes or uncommon terms. It also includes relevance grading to filter out irrelevant passages before passing them to an LLM.',
     link: {
       href: 'https://github.com/samimhamza/crag-hybrid-retriever',
       label: 'github.com/samimhamza/crag-hybrid-retriever',
@@ -403,8 +403,8 @@ export const projects = [
     date: '2026',
     context: 'University of Jyväskylä, academic project',
     description:
-      'A small academic project exploring RAG on public health articles. I built a scraper to collect articles, indexed them in ChromaDB, and tested how different chunk sizes and similarity thresholds affected answer quality.',
-    logo: logoPlanetaria,
+      'An academic coursework project exploring RAG on public health articles. I built a scraper to collect articles, indexed them in ChromaDB, and tested how different chunk sizes and similarity thresholds affected answer quality.',
+    logo: logoHealthRAG,
     tags: [
       'Python',
       'ChromaDB',
