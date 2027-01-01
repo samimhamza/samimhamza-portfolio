@@ -47,7 +47,7 @@ def job(role, period, org, place, bullets):
     left = "<b>%s</b> - %s" % (role, org)
     if place:
         left += ", " + place
-    t = Table([[Paragraph(left, sJob), Paragraph(period, sJobR)]], colWidths=[437, 90])
+    t = Table([[Paragraph(left, sJob), Paragraph(period, sJobR)]], colWidths=[447, 80])
     t.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0),
                            ("RIGHTPADDING", (0, 0), (-1, -1), 0),
                            ("TOPPADDING", (0, 0), (-1, -1), 2),
@@ -102,15 +102,27 @@ job("Software Development Specialist (AI/ML) - Summer Contract", "05/2026 - 08/2
         "Ran the POC in an AWS evaluation environment (Amplify, ECS, RDS, CloudWatch); documented the "
         "architecture, findings, limitations, and production requirements, and handed over.",
     ])
+job("Senior Software Engineer", "05/2024 - 07/2025", "Ramaki Group of Companies", "Kabul, Afghanistan", [
+    "Led an 8-person engineering team building <a href=\"https://dara.af\">Dara.af</a>, an e-commerce platform supporting hundreds of "
+    "product listings and daily customer orders (Laravel, PostgreSQL, React, Next.js).",
+    "Designed and optimized PostgreSQL schemas for orders, inventory, and merchant catalogs; developed "
+    "RESTful APIs and frontend features.",
+    "Wrote automated unit, integration, and feature tests against checkout and stock regressions; "
+    "reviewed pull requests, set coding standards, and mentored junior developers.",
+])
 job("Software Engineer", "09/2022 - 04/2024", "<a href=\"https://pglsystem.com\">Peace Global Logistics</a>", "United States (Remote)", [
     "Built core ERP modules for international logistics, shipment tracking, warehouse inventory, HR, and "
     "finance (NestJS, React, Next.js, PostgreSQL).",
     "Designed schemas around shipment milestones and optimized SQL for operational reporting; created "
     "reusable React/Tailwind components replacing manual spreadsheet workflows.",
 ])
-story.append(Paragraph(
-    "<b>Earlier roles:</b> Full-Stack Developer, "
-    "Smart Friqi (2021-2022); Web Developer, TwistedBits ICT (2021).", sBody))
+job("Full-Stack Developer", "07/2021 - 09/2022", "Smart Friqi", "Kabul, Afghanistan", [
+    "Developed ERP features and admin dashboards with Laravel, Nuxt.js, and PostgreSQL; added "
+    "real-time status tracking with WebSockets.",
+])
+job("Web Developer", "05/2021 - 07/2021", "TwistedBits ICT", "Kabul, Afghanistan", [
+    "Built internal management systems with PHP, Laravel, and Vue.js as part of a small team.",
+])
 
 heading("SELECTED PROJECTS")
 for name, period, tech, bullets in [
@@ -124,7 +136,7 @@ for name, period, tech, bullets in [
      ["Scraped public health articles, indexed them in ChromaDB (Python, RAG, LLM evaluation), and "
       "tested how chunk sizes and similarity thresholds affected answer quality."]),
 ]:
-    t = Table([[Paragraph("<b>" + name + "</b>", sJob), Paragraph(period, sJobR)]], colWidths=[437, 90])
+    t = Table([[Paragraph("<b>" + name + "</b>", sJob), Paragraph(period, sJobR)]], colWidths=[447, 80])
     t.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0),
                            ("TOPPADDING", (0, 0), (-1, -1), 3), ("BOTTOMPADDING", (0, 0), (-1, -1), 1)]))
     story.append(t)
