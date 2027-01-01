@@ -1,9 +1,8 @@
-import logoPGL from '@/images/logos/pgl.png'
+import logoPGL from '@/images/logos/pgl_new_logo.svg'
 import logoSmartFriqi from '@/images/logos/smart_friqi.svg'
-import logoRamaki from '@/images/logos/ramaki_logo.png'
+import logoRamaki from '@/images/logos/ramaki_new_logo.svg'
 import logoKonecranes from '@/images/logos/konecranes_logo.png'
 import logoTwistedBits from '@/images/logos/twisted_bits.png'
-import logoCosmos from '@/images/logos/cosmos.svg'
 import unitedLogo from '@/images/logos/united_logo.png'
 import logoGPF from '@/images/logos/gpf_logo.png'
 import logoTeebAlhoor from '@/images/logos/teebalhoor.svg'
@@ -113,19 +112,6 @@ export const experience = [
       'Built core modules for an internal ERP system handling logistics, shipments, HR, and finance.',
       'Wrote backend services in NestJS, designed relational database schemas, and optimized SQL queries.',
       'Created reusable frontend components with React, Next.js, and Tailwind CSS, working closely with the operations team to match their daily workflows.',
-    ],
-  },
-  {
-    company: 'Kabul University',
-    role: 'Instructor (Python & Machine Learning)',
-    period: '04/2022 – 10/2022',
-    start: '04/2022',
-    end: '10/2022',
-    location: 'Kabul, Afghanistan',
-    logo: logoCosmos,
-    bullets: [
-      'Taught introductory Python programming and machine learning basics to first- and second-year undergraduate students.',
-      'Prepared practical lab assignments covering data handling, basic model training, and evaluation.',
     ],
   },
   {
