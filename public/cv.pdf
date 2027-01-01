@@ -54,14 +54,14 @@ endobj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://pglsystem.com)
->> /Border [ 0 0 0 ] /Rect [ 128.894 440.218 228.5698 451.978 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 128.894 452.218 228.5698 463.978 ] /Subtype /Link /Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://github.com/samimhamza/crag-hybrid-retriever)
->> /Border [ 0 0 0 ] /Rect [ 34.1378 342.118 141.9574 353.878 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 34.1378 354.118 141.9574 365.878 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
@@ -81,7 +81,7 @@ endobj
 endobj
 13 0 obj
 <<
-/Author (Ahmad Samim Hamza) /CreationDate (D:20270101123030+02'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20270101123030+02'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (Ahmad Samim Hamza) /CreationDate (D:20270101123401+02'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20270101123401+02'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (\(unspecified\)) /Title (Ahmad Samim Hamza Resume) /Trapped /False
 >>
 endobj
@@ -92,7 +92,7 @@ endobj
 endobj
 15 0 obj
 <<
-/Length 8254
+/Length 8257
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -209,21 +209,21 @@ n 0 0 m 515.2441 0 l S
 Q
 Q
 q
-1 0 0 1 34.1378 538.178 cm
+1 0 0 1 34.1378 550.178 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 0 1 cm
 q
-BT 1 0 0 1 0 14.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Software Development Specialist \(AI/ML\) - Summer Contract) Tj /F1 9.8 Tf ( - Konecranes, Hyvink\344\344,) Tj T* (Finland) Tj T* ET
+BT 1 0 0 1 0 2.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Software Development Specialist \(AI/ML\) - Summer Contract) Tj /F1 9.8 Tf ( - Konecranes, Hyvink\344\344,) Tj ( ) Tj (Finland) Tj T* ET
 Q
 Q
 q
-1 0 0 1 417 1 cm
+1 0 0 1 437 1 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2.2 Tm /F1 9.8 Tf 12 TL 30.4534 0 Td (05/2026 - 08/2026) Tj T* -30.4534 0 Td ET
+BT 1 0 0 1 0 2.2 Tm /F1 9.8 Tf 12 TL 10.4534 0 Td (05/2026 - 08/2026) Tj T* -10.4534 0 Td ET
 Q
 Q
 q
@@ -231,7 +231,7 @@ Q
 Q
 Q
 q
-1 0 0 1 40.01575 514.978 cm
+1 0 0 1 40.01575 526.978 cm
 q
 BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
 0 0 0 rg
@@ -239,14 +239,14 @@ BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Built a proof-of-concept know
 Q
 Q
 q
-1 0 0 1 40.01575 479.178 cm
+1 0 0 1 40.01575 491.178 cm
 q
 BT 1 0 0 1 2 25.3 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
 BT 1 0 0 1 11 25.3 Tm .33 0 Td 11.6 TL /F1 9.5 Tf 0 0 0 rg (Compared three RAG architectures \(AWS Bedrock Agents & AgentCore, LangChain, LangGraph\), including a) Tj T* -0.33 0 Td (supervisor/collaborator multi-agent workflow; evaluated retrieval quality and query latency with a PostgreSQL) Tj T* (human-feedback pipeline.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 40.01575 454.978 cm
+1 0 0 1 40.01575 466.978 cm
 q
 BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
 0 0 0 rg
@@ -254,7 +254,7 @@ BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Ran the POC in an AWS evaluat
 Q
 Q
 q
-1 0 0 1 34.1378 438.978 cm
+1 0 0 1 34.1378 450.978 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -265,10 +265,10 @@ BT 1 0 0 1 0 2.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Software Engineer) Tj /F1 9.8 Tf 
 Q
 Q
 q
-1 0 0 1 417 1 cm
+1 0 0 1 437 1 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2.2 Tm /F1 9.8 Tf 12 TL 30.4534 0 Td (09/2022 - 04/2024) Tj T* -30.4534 0 Td ET
+BT 1 0 0 1 0 2.2 Tm /F1 9.8 Tf 12 TL 10.4534 0 Td (09/2022 - 04/2024) Tj T* -10.4534 0 Td ET
 Q
 Q
 q
@@ -276,7 +276,7 @@ Q
 Q
 Q
 q
-1 0 0 1 40.01575 415.778 cm
+1 0 0 1 40.01575 427.778 cm
 q
 BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
 0 0 0 rg
@@ -284,7 +284,7 @@ BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Built core ERP modules for in
 Q
 Q
 q
-1 0 0 1 40.01575 391.578 cm
+1 0 0 1 40.01575 403.578 cm
 q
 BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
 0 0 0 rg
@@ -292,20 +292,20 @@ BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Designed schemas around shipm
 Q
 Q
 q
-1 0 0 1 40.01575 378.978 cm
+1 0 0 1 40.01575 390.978 cm
 q
 BT 1 0 0 1 0 2.1 Tm 11.6 TL /F2 9.5 Tf 0 0 0 rg (Earlier roles:) Tj /F1 9.5 Tf ( Full-Stack Developer, Smart Friqi \(2021-2022\); Web Developer, TwistedBits ICT \(2021\).) Tj T* ET
 Q
 Q
 q
-1 0 0 1 40.01575 361.478 cm
+1 0 0 1 40.01575 373.478 cm
 q
 0 0 0 rg
 BT 1 0 0 1 0 2 Tm /F2 10.5 Tf 12.5 TL (SELECTED PROJECTS) Tj T* ET
 Q
 Q
 q
-1 0 0 1 40.01575 359.878 cm
+1 0 0 1 40.01575 371.878 cm
 q
 .6 w
 1 J
@@ -314,7 +314,7 @@ n 0 0 m 515.2441 0 l S
 Q
 Q
 q
-1 0 0 1 34.1378 340.878 cm
+1 0 0 1 34.1378 352.878 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -325,10 +325,10 @@ BT 1 0 0 1 0 2.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (CRAG Hybrid Retriever) Tj ( - Ope
 Q
 Q
 q
-1 0 0 1 417 1 cm
+1 0 0 1 437 1 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2.2 Tm /F1 9.8 Tf 12 TL 88.2048 0 Td (2026) Tj T* -88.2048 0 Td ET
+BT 1 0 0 1 0 2.2 Tm /F1 9.8 Tf 12 TL 68.2048 0 Td (2026) Tj T* -68.2048 0 Td ET
 Q
 Q
 q
@@ -336,7 +336,7 @@ Q
 Q
 Q
 q
-1 0 0 1 40.01575 306.078 cm
+1 0 0 1 40.01575 318.078 cm
 q
 BT 1 0 0 1 2 25.3 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
 0 0 0 rg
@@ -344,7 +344,7 @@ BT 1 0 0 1 11 25.3 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Python library combining BM25
 Q
 Q
 q
-1 0 0 1 34.1378 289.078 cm
+1 0 0 1 34.1378 301.078 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -356,10 +356,10 @@ BT 1 0 0 1 0 2.2 Tm /F2 9.8 Tf 12 TL (Health Information RAG Chatbot - Academic 
 Q
 Q
 q
-1 0 0 1 417 1 cm
+1 0 0 1 437 1 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2.2 Tm /F1 9.8 Tf 12 TL 88.2048 0 Td (2026) Tj T* -88.2048 0 Td ET
+BT 1 0 0 1 0 2.2 Tm /F1 9.8 Tf 12 TL 68.2048 0 Td (2026) Tj T* -68.2048 0 Td ET
 Q
 Q
 q
@@ -367,7 +367,7 @@ Q
 Q
 Q
 q
-1 0 0 1 40.01575 265.878 cm
+1 0 0 1 40.01575 277.878 cm
 q
 BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
 0 0 0 rg
@@ -375,13 +375,13 @@ BT 1 0 0 1 11 13.7 Tm /F1 9.5 Tf 11.6 TL .33 0 Td (Scraped public health article
 Q
 Q
 q
-1 0 0 1 40.01575 248.378 cm
+1 0 0 1 40.01575 260.378 cm
 q
 BT 1 0 0 1 0 2 Tm 12.5 TL /F2 10.5 Tf 0 0 0 rg (EDUCATION & LANGUAGES) Tj T* ET
 Q
 Q
 q
-1 0 0 1 40.01575 246.778 cm
+1 0 0 1 40.01575 258.778 cm
 q
 .6 w
 1 J
@@ -390,7 +390,7 @@ n 0 0 m 515.2441 0 l S
 Q
 Q
 q
-1 0 0 1 40.01575 197.378 cm
+1 0 0 1 40.01575 209.378 cm
 q
 BT 1 0 0 1 0 36.9 Tm 11.6 TL /F2 9.5 Tf 0 0 0 rg (Master's in Artificial Intelligence) Tj /F1 9.5 Tf (, University of Jyv\344skyl\344 \(08/2025 - Present, expected May 2027\). Thesis: LLM-assisted) Tj T* (validation for multi-objective optimization in forest planning.) Tj  T* /F2 9.5 Tf (Bachelor of Computer Science \(Software Engineering\)) Tj /F1 9.5 Tf (, Kabul University \(2017 - 2021\).) Tj  T* /F2 9.5 Tf (Languages:) Tj /F1 9.5 Tf ( English \(Fluent\) | Finnish \(A1, actively learning\) | Persian \(Native\)) Tj T* ET
 Q
@@ -419,7 +419,7 @@ xref
 trailer
 <<
 /ID 
-[<3f5e8941d0c736e466047c5c2882aa78><3f5e8941d0c736e466047c5c2882aa78>]
+[<28760b32fcd3b47775fec673bb7fc879><28760b32fcd3b47775fec673bb7fc879>]
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 13 0 R
@@ -427,5 +427,5 @@ trailer
 /Size 16
 >>
 startxref
-10577
+10580
 %%EOF
