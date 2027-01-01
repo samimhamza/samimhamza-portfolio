@@ -47,7 +47,7 @@ def job(role, period, org, place, bullets):
     left = "<b>%s</b> - %s" % (role, org)
     if place:
         left += ", " + place
-    t = Table([[Paragraph(left, sJob), Paragraph(period, sJobR)]], colWidths=[417, 110])
+    t = Table([[Paragraph(left, sJob), Paragraph(period, sJobR)]], colWidths=[437, 90])
     t.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0),
                            ("RIGHTPADDING", (0, 0), (-1, -1), 0),
                            ("TOPPADDING", (0, 0), (-1, -1), 2),
@@ -93,7 +93,7 @@ for label, items in [
 
 heading("WORK EXPERIENCE")
 job("Software Development Specialist (AI/ML) - Summer Contract", "05/2026 - 08/2026",
-    "Konecranes", "Hyvinkää, Finland", [
+    "Konecranes", "Hyvinkää,&nbsp;Finland", [
         "Built a proof-of-concept knowledge assistant for searching technical documents (PDF, XML, XLSX "
         "indexed in S3) behind a shared Next.js and FastAPI application.",
         "Compared three RAG architectures (AWS Bedrock Agents &amp; AgentCore, LangChain, LangGraph), "
@@ -124,7 +124,7 @@ for name, period, tech, bullets in [
      ["Scraped public health articles, indexed them in ChromaDB (Python, RAG, LLM evaluation), and "
       "tested how chunk sizes and similarity thresholds affected answer quality."]),
 ]:
-    t = Table([[Paragraph("<b>" + name + "</b>", sJob), Paragraph(period, sJobR)]], colWidths=[417, 110])
+    t = Table([[Paragraph("<b>" + name + "</b>", sJob), Paragraph(period, sJobR)]], colWidths=[437, 90])
     t.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0),
                            ("TOPPADDING", (0, 0), (-1, -1), 3), ("BOTTOMPADDING", (0, 0), (-1, -1), 1)]))
     story.append(t)
