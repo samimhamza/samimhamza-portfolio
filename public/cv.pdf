@@ -88,7 +88,7 @@ endobj
 endobj
 14 0 obj
 <<
-/Author (Ahmad Samim Hamza) /CreationDate (D:20270101124119+02'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20270101124119+02'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (Ahmad Samim Hamza) /CreationDate (D:20270101125019+02'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20270101125019+02'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (\(unspecified\)) /Title (Ahmad Samim Hamza Resume) /Trapped /False
 >>
 endobj
@@ -99,7 +99,7 @@ endobj
 endobj
 16 0 obj
 <<
-/Length 10702
+/Length 10945
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -120,13 +120,13 @@ Q
 q
 1 0 0 1 40.01575 765.878 cm
 q
-BT 1 0 0 1 0 3 Tm 83.86355 0 Td 12 TL /F1 9 Tf 0 0 0 rg (samim.hamza7@gmail.com) Tj ( | ) Tj (+358 449543211) Tj ( | Jyv\344skyl\344, Finland | ) Tj (samimhamza.com) Tj T* -83.86355 0 Td ET
+BT 1 0 0 1 0 3 Tm 83.86355 0 Td 12 TL /F1 9 Tf .058824 .298039 .505882 rg (samim.hamza7@gmail.com) Tj 0 0 0 rg ( | ) Tj .058824 .298039 .505882 rg (+358 449543211) Tj 0 0 0 rg ( | Jyv\344skyl\344, Finland | ) Tj .058824 .298039 .505882 rg (samimhamza.com) Tj T* -83.86355 0 Td ET
 Q
 Q
 q
 1 0 0 1 40.01575 753.878 cm
 q
-BT 1 0 0 1 0 3 Tm 132.4185 0 Td 12 TL /F1 9 Tf 0 0 0 rg (linkedin.com/in/ahmadsamimhamza) Tj ( | ) Tj (github.com/samimhamza) Tj T* -132.4185 0 Td ET
+BT 1 0 0 1 0 3 Tm 132.4185 0 Td 12 TL /F1 9 Tf .058824 .298039 .505882 rg (linkedin.com/in/ahmadsamimhamza) Tj 0 0 0 rg ( | ) Tj .058824 .298039 .505882 rg (github.com/samimhamza) Tj T* -132.4185 0 Td ET
 Q
 Q
 q
@@ -286,7 +286,7 @@ q
 1 0 0 1 40.01575 427.778 cm
 q
 BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
-BT 1 0 0 1 11 13.7 Tm .33 0 Td 11.6 TL /F1 9.5 Tf 0 0 0 rg (Led an 8-person engineering team building ) Tj (Dara.af) Tj (, an e-commerce platform supporting hundreds of product listings) Tj T* -0.33 0 Td (and daily customer orders \(Laravel, PostgreSQL, React, Next.js\).) Tj T* ET
+BT 1 0 0 1 11 13.7 Tm .33 0 Td 11.6 TL /F1 9.5 Tf 0 0 0 rg (Led an 8-person engineering team building ) Tj .058824 .298039 .505882 rg (Dara.af) Tj 0 0 0 rg (, an e-commerce platform supporting hundreds of product listings) Tj T* -0.33 0 Td (and daily customer orders \(Laravel, PostgreSQL, React, Next.js\).) Tj T* ET
 Q
 Q
 q
@@ -313,7 +313,7 @@ BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 0 1 cm
 q
-BT 1 0 0 1 0 2.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Software Engineer) Tj /F1 9.8 Tf ( - ) Tj (Peace Global Logistics) Tj (, United States \(Remote\)) Tj T* ET
+BT 1 0 0 1 0 2.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Software Engineer) Tj /F1 9.8 Tf ( - ) Tj .058824 .298039 .505882 rg (Peace Global Logistics) Tj 0 0 0 rg (, United States \(Remote\)) Tj T* ET
 Q
 Q
 q
@@ -427,7 +427,7 @@ BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 0 1 cm
 q
-BT 1 0 0 1 0 2.2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (CRAG Hybrid Retriever) Tj ( - Open-Source Python Retrieval Library) Tj T* ET
+BT 1 0 0 1 0 2.2 Tm 12 TL /F2 9.8 Tf .058824 .298039 .505882 rg (CRAG Hybrid Retriever) Tj 0 0 0 rg ( - Open-Source Python Retrieval Library) Tj T* ET
 Q
 Q
 q
@@ -526,7 +526,7 @@ xref
 trailer
 <<
 /ID 
-[<3f88b18b3e898b530d2c142f9aaf289b><3f88b18b3e898b530d2c142f9aaf289b>]
+[<4bb4359f195798346008b32ce502ccbf><4bb4359f195798346008b32ce502ccbf>]
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 14 0 R
@@ -534,5 +534,5 @@ trailer
 /Size 17
 >>
 startxref
-13199
+13442
 %%EOF

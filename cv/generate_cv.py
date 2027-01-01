@@ -60,11 +60,11 @@ def job(role, period, org, place, bullets):
 story.append(Paragraph("Ahmad Samim Hamza", sName))
 story.append(Paragraph("Software Engineer | Applied AI", sTitle))
 story.append(Paragraph(
-    '<a href="mailto:samim.hamza7@gmail.com">samim.hamza7@gmail.com</a> | <a href="tel:+358449543211">+358 449543211</a> | '
-    'Jyväskylä, Finland | <a href="https://samimhamza.com">samimhamza.com</a>', sContact))
+    '<a href="mailto:samim.hamza7@gmail.com" color="#0f4c81">samim.hamza7@gmail.com</a> | <a href="tel:+358449543211" color="#0f4c81">+358 449543211</a> | '
+    'Jyväskylä, Finland | <a href="https://samimhamza.com" color="#0f4c81">samimhamza.com</a>', sContact))
 story.append(Paragraph(
-    '<a href="https://www.linkedin.com/in/ahmadsamimhamza/">linkedin.com/in/ahmadsamimhamza</a> | '
-    '<a href="https://github.com/samimhamza">github.com/samimhamza</a>', sContact))
+    '<a href="https://www.linkedin.com/in/ahmadsamimhamza/" color="#0f4c81">linkedin.com/in/ahmadsamimhamza</a> | '
+    '<a href="https://github.com/samimhamza" color="#0f4c81">github.com/samimhamza</a>', sContact))
 story.append(Paragraph(
     "Open to full-time roles | Able to relocate within Finland | "
     "No employer sponsorship needed", sAvail))
@@ -103,14 +103,14 @@ job("Software Development Specialist (AI/ML) - Summer Contract", "05/2026 - 08/2
         "architecture, findings, limitations, and production requirements, and handed over.",
     ])
 job("Senior Software Engineer", "05/2024 - 07/2025", "Ramaki Group of Companies", "Kabul, Afghanistan", [
-    "Led an 8-person engineering team building <a href=\"https://dara.af\">Dara.af</a>, an e-commerce platform supporting hundreds of "
+    "Led an 8-person engineering team building <a href=\"https://dara.af\" color=\"#0f4c81\">Dara.af</a>, an e-commerce platform supporting hundreds of "
     "product listings and daily customer orders (Laravel, PostgreSQL, React, Next.js).",
     "Designed and optimized PostgreSQL schemas for orders, inventory, and merchant catalogs; developed "
     "RESTful APIs and frontend features.",
     "Wrote automated unit, integration, and feature tests against checkout and stock regressions; "
     "reviewed pull requests, set coding standards, and mentored junior developers.",
 ])
-job("Software Engineer", "09/2022 - 04/2024", "<a href=\"https://pglsystem.com\">Peace Global Logistics</a>", "United States (Remote)", [
+job("Software Engineer", "09/2022 - 04/2024", "<a href=\"https://pglsystem.com\" color=\"#0f4c81\">Peace Global Logistics</a>", "United States (Remote)", [
     "Built core ERP modules for international logistics, shipment tracking, warehouse inventory, HR, and "
     "finance (NestJS, React, Next.js, PostgreSQL).",
     "Designed schemas around shipment milestones and optimized SQL for operational reporting; created "
@@ -126,7 +126,7 @@ job("Web Developer", "05/2021 - 07/2021", "TwistedBits ICT", "Kabul, Afghanistan
 
 heading("SELECTED PROJECTS")
 for name, period, tech, bullets in [
-    ("<a href=\"https://github.com/samimhamza/crag-hybrid-retriever\">CRAG Hybrid Retriever</a> - Open-Source Python Retrieval Library", "2026",
+    ("<a href=\"https://github.com/samimhamza/crag-hybrid-retriever\" color=\"#0f4c81\">CRAG Hybrid Retriever</a> - Open-Source Python Retrieval Library", "2026",
      "",
      ["Python library combining BM25 keyword search and dense vectors via Reciprocal Rank Fusion, with "
       "ONNX cross-encoder reranking (FlashRank), relevance grading before LLM generation, and IR metrics "
